@@ -21468,6 +21468,17 @@
    "type": "package",
    "versions": []
   },
+  "de24e71b-f2d9-4f00-95b8-863b6c3038f5": {
+   "format": "npm",
+   "id": "de24e71b-f2d9-4f00-95b8-863b6c3038f5",
+   "last_updated": "2026-11-29T00:45:08.317337+00:00",
+   "legacy": false,
+   "name": "@c1-ease/commerce",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20324",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "de2a4a46-63f1-4110-ae87-0ed8a4fcbe95": {
    "format": "npm",
    "id": "de2a4a46-63f1-4110-ae87-0ed8a4fcbe95",
@@ -23650,6 +23661,17 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "f405a25d-c4f2-46b0-ae34-e5a10647932e": {
+   "format": "npm",
+   "id": "f405a25d-c4f2-46b0-ae34-e5a10647932e",
+   "last_updated": "2026-11-29T00:43:46.132675+00:00",
+   "legacy": false,
+   "name": "paystation-embed-app",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
   },
   "f43e22f7-e3b2-45a6-bc8c-afac9598d171": {
    "format": "npm",
@@ -26225,5 +26247,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-11-29T00:37:06.171137+00:00"
+ "updated": "2026-11-29T08:44:34.295833+00:00"
 }
