@@ -2229,6 +2229,19 @@
    "type": "package",
    "versions": []
   },
+  "1585db47-323a-4bdf-ac1c-ac00616b4d20": {
+   "format": "python",
+   "id": "1585db47-323a-4bdf-ac1c-ac00616b4d20",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "shellapp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "1595acdb-c1f2-4fa9-bbd5-d8f7f563699c": {
    "format": "python",
    "id": "1595acdb-c1f2-4fa9-bbd5-d8f7f563699c",
@@ -2989,6 +3002,19 @@
     "1.4.0.6"
    ]
   },
+  "1b5cdb63-8475-4746-bb3e-0a25f2f0a381": {
+   "format": "python",
+   "id": "1b5cdb63-8475-4746-bb3e-0a25f2f0a381",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "boogishell3",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "1ba62973-5f47-4c12-92b7-d8b9bde2c0bf": {
    "format": "nuget",
    "id": "1ba62973-5f47-4c12-92b7-d8b9bde2c0bf",
@@ -3316,6 +3342,17 @@
    "legacy": false,
    "name": "@bellaxchan/libsignal-node",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20181",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "1f7ad378-89f8-44ab-802d-99f8af653d2e": {
+   "format": "python",
+   "id": "1f7ad378-89f8-44ab-802d-99f8af653d2e",
+   "last_updated": "2026-11-30T04:55:25.774321+00:00",
+   "legacy": false,
+   "name": "boogishell",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -4278,6 +4315,19 @@
    "severity": "low",
    "type": "package",
    "versions": []
+  },
+  "28f0b7e8-bd9c-4e1f-ba4b-cee8ce2db100": {
+   "format": "python",
+   "id": "28f0b7e8-bd9c-4e1f-ba4b-cee8ce2db100",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "myshellcode2",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "290bd218-4d70-41da-a17a-88d2d2e1f84f": {
    "format": "npm",
@@ -5432,6 +5482,19 @@
    "type": "package",
    "versions": []
   },
+  "3658981e-d199-4a95-af2e-cc477b0ef4a6": {
+   "format": "python",
+   "id": "3658981e-d199-4a95-af2e-cc477b0ef4a6",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "xxxsss",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "36732d1d-74b4-49ca-ba1d-7d23017f6826": {
    "format": "npm",
    "id": "36732d1d-74b4-49ca-ba1d-7d23017f6826",
@@ -5592,6 +5655,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "37e33501-c3dc-477b-bc78-dedbc8e4d7fe": {
+   "format": "python",
+   "id": "37e33501-c3dc-477b-bc78-dedbc8e4d7fe",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "sadsacxz",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "3801a217-0e39-4a6b-b772-2b977eb75d5a": {
    "format": "ruby",
@@ -5883,7 +5959,7 @@
   "3b851021-4f93-4a85-90bd-d58c81269928": {
    "format": "npm",
    "id": "3b851021-4f93-4a85-90bd-d58c81269928",
-   "last_updated": "2026-11-24T12:13:10.092848+00:00",
+   "last_updated": "2026-11-30T01:11:10.339856+00:00",
    "legacy": false,
    "name": "aia-b-locator-fe",
    "osv_url": null,
@@ -8996,6 +9072,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "5d7f7d0d-9af0-4602-9c84-920834074852": {
+   "format": "python",
+   "id": "5d7f7d0d-9af0-4602-9c84-920834074852",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "saazsdz",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "5d8db2b4-6225-4a18-aee2-1a83ebaca966": {
    "format": "npm",
@@ -13076,6 +13165,19 @@
    "type": "package",
    "versions": []
   },
+  "859aa1b9-658b-4c23-8061-1cf03f169f51": {
+   "format": "python",
+   "id": "859aa1b9-658b-4c23-8061-1cf03f169f51",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "xxxxssss",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "85ad8a20-5719-4468-8f54-792cb2fecb1f": {
    "format": "npm",
    "id": "85ad8a20-5719-4468-8f54-792cb2fecb1f",
@@ -13560,6 +13662,17 @@
    "last_updated": "2026-11-24T21:00:57.021602+00:00",
    "legacy": false,
    "name": "mobiwaefhxc3",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "8b0279ae-a269-4ebf-b0f1-8fb2e334cc27": {
+   "format": "npm",
+   "id": "8b0279ae-a269-4ebf-b0f1-8fb2e334cc27",
+   "last_updated": "2026-11-30T04:50:42.369353+00:00",
+   "legacy": false,
+   "name": "fable-csp-poc",
    "osv_url": null,
    "severity": "medium",
    "type": "package",
@@ -16383,6 +16496,19 @@
    "type": "package",
    "versions": []
   },
+  "a5c633db-6714-4110-acd9-221169a1d071": {
+   "format": "python",
+   "id": "a5c633db-6714-4110-acd9-221169a1d071",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "boogishell2",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "a5eb7b98-836c-4540-8de9-474a4245c727": {
    "format": "npm",
    "id": "a5eb7b98-836c-4540-8de9-474a4245c727",
@@ -17805,6 +17931,19 @@
    "type": "package",
    "versions": []
   },
+  "b6830f28-77b4-45e8-b60f-e66e5a2119ba": {
+   "format": "python",
+   "id": "b6830f28-77b4-45e8-b60f-e66e5a2119ba",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "myshellcode4",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "b691e4be-17fe-4b0e-9a66-3d59ac98fa68": {
    "format": "npm",
    "id": "b691e4be-17fe-4b0e-9a66-3d59ac98fa68",
@@ -18350,6 +18489,19 @@
    "severity": "medium",
    "type": "package",
    "versions": []
+  },
+  "bc5314d9-7116-4cbc-935c-afca2c49bfa4": {
+   "format": "python",
+   "id": "bc5314d9-7116-4cbc-935c-afca2c49bfa4",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "boogipoper",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "bc7f5b9a-89d8-4e0d-bcb6-c31b1f9a174d": {
    "format": "npm",
@@ -24121,6 +24273,19 @@
    "type": "package",
    "versions": []
   },
+  "f85005f5-56f0-4426-81be-bf9648a266d6": {
+   "format": "python",
+   "id": "f85005f5-56f0-4426-81be-bf9648a266d6",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "shellapp1",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "f879def9-2501-45f1-a0ab-480aaab0e44c": {
    "format": "npm",
    "id": "f879def9-2501-45f1-a0ab-480aaab0e44c",
@@ -24759,6 +24924,19 @@
    "severity": "critical",
    "type": "package",
    "versions": []
+  },
+  "fe22e47a-cc73-4772-88d6-bbdb5240dada": {
+   "format": "python",
+   "id": "fe22e47a-cc73-4772-88d6-bbdb5240dada",
+   "last_updated": "2026-11-30T06:44:41.087947+00:00",
+   "legacy": false,
+   "name": "boogishell4",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "fe2b194f-9505-4417-8b0e-0993ca976c92": {
    "format": "ruby",
@@ -26247,5 +26425,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-11-30T00:11:09.728552+00:00"
+ "updated": "2026-11-30T08:20:24.492050+00:00"
 }
