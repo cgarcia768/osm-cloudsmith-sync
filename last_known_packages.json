@@ -13212,7 +13212,7 @@
   "7f1e6ff4-a292-4781-889b-b27260c47cc8": {
    "format": "npm",
    "id": "7f1e6ff4-a292-4781-889b-b27260c47cc8",
-   "last_updated": "2026-12-13T19:14:12.359875+00:00",
+   "last_updated": "2026-12-14T22:32:17.591825+00:00",
    "legacy": false,
    "name": "ionic-youtube-streams",
    "osv_url": null,
@@ -23394,6 +23394,17 @@
     "1.0.0"
    ]
   },
+  "e5219549-f9d9-476a-a87a-dc0881d5c44c": {
+   "format": "php",
+   "id": "e5219549-f9d9-476a-a87a-dc0881d5c44c",
+   "last_updated": "2026-12-15T00:41:27.595746+00:00",
+   "legacy": false,
+   "name": "wordpress.premium/searchwp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "e528a21a-503a-456f-ab6e-5955f5bab78c": {
    "format": "npm",
    "id": "e528a21a-503a-456f-ab6e-5955f5bab78c",
@@ -27775,5 +27786,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-14T20:45:09.827440+00:00"
+ "updated": "2026-12-15T05:03:29.153608+00:00"
 }
