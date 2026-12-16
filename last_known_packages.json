@@ -1154,6 +1154,17 @@
    "type": "package",
    "versions": []
   },
+  "0ad06c42-28a1-490c-b705-f82b524ee930": {
+   "format": "python",
+   "id": "0ad06c42-28a1-490c-b705-f82b524ee930",
+   "last_updated": "2026-12-15T11:54:39.924044+00:00",
+   "legacy": false,
+   "name": "asyn-scan",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "0af2273a-67ce-4fe5-bd8c-cca4c0cc7a97": {
    "format": "npm",
    "id": "0af2273a-67ce-4fe5-bd8c-cca4c0cc7a97",
@@ -10658,7 +10669,7 @@
   "68437701-1447-443a-9223-c30cea5d581a": {
    "format": "npm",
    "id": "68437701-1447-443a-9223-c30cea5d581a",
-   "last_updated": "2026-12-14T08:31:13.686141+00:00",
+   "last_updated": "2026-12-15T11:39:00.772792+00:00",
    "legacy": false,
    "name": "@dead.internet.company/hal-assistant",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-21828",
@@ -27786,5 +27797,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-15T05:03:29.153608+00:00"
+ "updated": "2026-12-16T01:08:53.473429+00:00"
 }
