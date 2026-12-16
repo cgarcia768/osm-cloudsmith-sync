@@ -506,6 +506,17 @@
    "type": "package",
    "versions": []
   },
+  "05f22dbf-1b94-4960-8c67-831e7a2effe2": {
+   "format": "npm",
+   "id": "05f22dbf-1b94-4960-8c67-831e7a2effe2",
+   "last_updated": "2026-12-16T11:32:48.834155+00:00",
+   "legacy": false,
+   "name": "@dead.internet/hal-ai",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "0619b55f-1958-479c-83ae-4f582e499ac8": {
    "format": "npm",
    "id": "0619b55f-1958-479c-83ae-4f582e499ac8",
@@ -5607,6 +5618,17 @@
    "type": "package",
    "versions": []
   },
+  "35baf656-5880-4e28-8afb-3ba8f1d3296d": {
+   "format": "go",
+   "id": "35baf656-5880-4e28-8afb-3ba8f1d3296d",
+   "last_updated": "2026-12-16T07:47:11.214139+00:00",
+   "legacy": false,
+   "name": "4481d20f1a97e0.app.lhr.life/cfgutil",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "35bbb1f4-eb20-4ac3-8759-22a130fa181a": {
    "format": "php",
    "id": "35bbb1f4-eb20-4ac3-8759-22a130fa181a",
@@ -7577,6 +7599,17 @@
    "type": "package",
    "versions": []
   },
+  "47e9e56c-a76e-4a43-aab5-75c88ee015d6": {
+   "format": "npm",
+   "id": "47e9e56c-a76e-4a43-aab5-75c88ee015d6",
+   "last_updated": "2026-12-16T11:23:55.026711+00:00",
+   "legacy": false,
+   "name": "banner-debounce-utils",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
   "47ebafa5-d0e0-44dd-9bdb-e4d7d8b48cbb": {
    "format": "npm",
    "id": "47ebafa5-d0e0-44dd-9bdb-e4d7d8b48cbb",
@@ -9533,6 +9566,17 @@
    "type": "package",
    "versions": []
   },
+  "5db77264-4b44-4030-afbc-3aa0816e7d50": {
+   "format": "npm",
+   "id": "5db77264-4b44-4030-afbc-3aa0816e7d50",
+   "last_updated": "2026-12-16T11:32:56.238523+00:00",
+   "legacy": false,
+   "name": "tiny-pixel-beacon-helper",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
   "5dc756de-5699-4a7d-8235-5e781d214fef": {
    "format": "python",
    "id": "5dc756de-5699-4a7d-8235-5e781d214fef",
@@ -9657,6 +9701,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "5eee7c51-190d-43ff-b638-cf31180d9dbd": {
+   "format": "npm",
+   "id": "5eee7c51-190d-43ff-b638-cf31180d9dbd",
+   "last_updated": "2026-12-16T11:32:00.968833+00:00",
+   "legacy": false,
+   "name": "yantobail",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-19040",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.11"
+   ]
   },
   "5f0acf45-4d0f-4ee4-a354-b397b0561cfa": {
    "format": "npm",
@@ -11690,6 +11747,17 @@
    "type": "package",
    "versions": []
   },
+  "71064705-e24e-41f8-a840-32a6a6e73901": {
+   "format": "npm",
+   "id": "71064705-e24e-41f8-a840-32a6a6e73901",
+   "last_updated": "2026-12-16T11:33:25.376113+00:00",
+   "legacy": false,
+   "name": "tiny-string-case-helper",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "71275ef0-0622-450b-833b-561d0362d34d": {
    "format": "ruby",
    "id": "71275ef0-0622-450b-833b-561d0362d34d",
@@ -13217,6 +13285,17 @@
    "name": "gemini-adapter",
    "osv_url": "https://osv.dev/vulnerability/MAL-2022-3324",
    "severity": "unknown",
+   "type": "package",
+   "versions": []
+  },
+  "7f0cc7b4-a703-4353-8dd4-97368d9b44d4": {
+   "format": "go",
+   "id": "7f0cc7b4-a703-4353-8dd4-97368d9b44d4",
+   "last_updated": "2026-12-16T07:54:17.584832+00:00",
+   "legacy": false,
+   "name": "0889eca78c0eae.app.lhr.life/cfgutil",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -20868,6 +20947,17 @@
    "type": "package",
    "versions": []
   },
+  "ca46f917-254e-47db-86f1-a8e2bca82c07": {
+   "format": "npm",
+   "id": "ca46f917-254e-47db-86f1-a8e2bca82c07",
+   "last_updated": "2026-12-16T11:33:23.878875+00:00",
+   "legacy": false,
+   "name": "tiny-array-uniq-helper",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ca68dbb8-d497-4b76-9293-56631a2a4ff4": {
    "format": "npm",
    "id": "ca68dbb8-d497-4b76-9293-56631a2a4ff4",
@@ -27797,5 +27887,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-16T01:08:53.473429+00:00"
+ "updated": "2026-12-16T12:21:42.568398+00:00"
 }
