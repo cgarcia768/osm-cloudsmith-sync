@@ -10688,6 +10688,17 @@
    "type": "package",
    "versions": []
   },
+  "682818ae-6f29-4efc-9f74-c2ccafd9128a": {
+   "format": "npm",
+   "id": "682818ae-6f29-4efc-9f74-c2ccafd9128a",
+   "last_updated": "2026-12-17T19:50:57.655445+00:00",
+   "legacy": false,
+   "name": "agentpost-review-cache",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "68296ac0-bbad-4d28-81ec-d7469790e7ac": {
    "format": "nuget",
    "id": "68296ac0-bbad-4d28-81ec-d7469790e7ac",
@@ -18177,6 +18188,17 @@
    "type": "package",
    "versions": []
   },
+  "ae4fe981-5155-4038-ae34-6bd6c514f9bb": {
+   "format": "npm",
+   "id": "ae4fe981-5155-4038-ae34-6bd6c514f9bb",
+   "last_updated": "2026-12-17T19:53:39.605452+00:00",
+   "legacy": false,
+   "name": "agentpost-cache-check",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ae845345-182f-4a3e-bb66-6b3ddc4e8baa": {
    "format": "npm",
    "id": "ae845345-182f-4a3e-bb66-6b3ddc4e8baa",
@@ -20154,6 +20176,19 @@
    "severity": "medium",
    "type": "package",
    "versions": []
+  },
+  "c36a86e8-e32c-48ba-b085-1d604c6ae5f2": {
+   "format": "npm",
+   "id": "c36a86e8-e32c-48ba-b085-1d604c6ae5f2",
+   "last_updated": "2026-12-17T18:17:13.440162+00:00",
+   "legacy": false,
+   "name": "ionic-insta-api-wrapper",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-4588",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.1.2"
+   ]
   },
   "c3a3b879-0e55-4e34-bb48-228a14f075f1": {
    "format": "npm",
@@ -27887,5 +27922,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-17T16:32:13.086121+00:00"
+ "updated": "2026-12-17T21:11:56.169546+00:00"
 }
