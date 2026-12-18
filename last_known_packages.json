@@ -5930,6 +5930,17 @@
     "0.1.0"
    ]
   },
+  "37f460e6-3cc9-44cc-8634-917559ab330f": {
+   "format": "python",
+   "id": "37f460e6-3cc9-44cc-8634-917559ab330f",
+   "last_updated": "2026-12-18T17:05:14.892162+00:00",
+   "legacy": false,
+   "name": "pyhrev100",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21932",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "3801a217-0e39-4a6b-b772-2b977eb75d5a": {
    "format": "ruby",
    "id": "3801a217-0e39-4a6b-b772-2b977eb75d5a",
@@ -8156,6 +8167,17 @@
    "type": "package",
    "versions": []
   },
+  "4d113036-93c4-4571-9486-ccbf5f2668ac": {
+   "format": "python",
+   "id": "4d113036-93c4-4571-9486-ccbf5f2668ac",
+   "last_updated": "2026-12-18T17:08:45.483168+00:00",
+   "legacy": false,
+   "name": "pyhrev200",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4d127983-3f42-45f9-9f21-c1dcbbda3b46": {
    "format": "npm",
    "id": "4d127983-3f42-45f9-9f21-c1dcbbda3b46",
@@ -9527,6 +9549,17 @@
    "legacy": false,
    "name": "dowload_ebok_la_ternura_de_dios_by_papa_francisco_kq4hn",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19063",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "5cf60f55-d1c0-43a7-b7c4-210348aa03f7": {
+   "format": "python",
+   "id": "5cf60f55-d1c0-43a7-b7c4-210348aa03f7",
+   "last_updated": "2026-12-18T17:07:36.998987+00:00",
+   "legacy": false,
+   "name": "pyhrev102",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21943",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -15184,6 +15217,17 @@
     "v0.0.0-20220825235155-ad63d73f0d4b"
    ]
   },
+  "9204a813-476a-4576-8411-89ae4c872d13": {
+   "format": "python",
+   "id": "9204a813-476a-4576-8411-89ae4c872d13",
+   "last_updated": "2026-12-18T17:03:30.944292+00:00",
+   "legacy": false,
+   "name": "pyhrev99",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21934",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "920bd920-b47e-44ab-9d08-05609a2aa0ce": {
    "format": "python",
    "id": "920bd920-b47e-44ab-9d08-05609a2aa0ce",
@@ -18836,6 +18880,17 @@
     "1.0.0"
    ]
   },
+  "b57eeac4-e119-423a-b78d-29b33bddaa13": {
+   "format": "python",
+   "id": "b57eeac4-e119-423a-b78d-29b33bddaa13",
+   "last_updated": "2026-12-18T17:04:34.180714+00:00",
+   "legacy": false,
+   "name": "pyhrev201",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22005",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b592b183-e420-4639-ab00-8ffb2d475624": {
    "format": "python",
    "id": "b592b183-e420-4639-ab00-8ffb2d475624",
@@ -19474,6 +19529,17 @@
    "name": "azure-langchain-example",
    "osv_url": null,
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "bbeb1469-3792-43f8-aae7-01e73f7756df": {
+   "format": "python",
+   "id": "bbeb1469-3792-43f8-aae7-01e73f7756df",
+   "last_updated": "2026-12-18T17:07:08.318494+00:00",
+   "legacy": false,
+   "name": "pyhrev101",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21933",
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -26190,6 +26256,17 @@
    "type": "package",
    "versions": []
   },
+  "fc1e55f0-0dc7-472b-88f7-5a35e008a9cc": {
+   "format": "python",
+   "id": "fc1e55f0-0dc7-472b-88f7-5a35e008a9cc",
+   "last_updated": "2026-12-18T17:09:44.93855+00:00",
+   "legacy": false,
+   "name": "pysyshelper201",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "fc3d4cfa-022d-4c98-b128-4d8ce99ed729": {
    "format": "npm",
    "id": "fc3d4cfa-022d-4c98-b128-4d8ce99ed729",
@@ -27933,5 +28010,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-18T13:50:33.720251+00:00"
+ "updated": "2026-12-18T18:53:02.806349+00:00"
 }
