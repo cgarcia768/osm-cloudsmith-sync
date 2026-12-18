@@ -4036,6 +4036,17 @@
     "1.0.0"
    ]
   },
+  "24421734-6f22-48a3-98c7-b5e506082775": {
+   "format": "npm",
+   "id": "24421734-6f22-48a3-98c7-b5e506082775",
+   "last_updated": "2026-12-18T06:27:09.920237+00:00",
+   "legacy": false,
+   "name": "@divineubg/divine",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-14043",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "244243c5-61b7-46e7-a55e-7386af7f2387": {
    "format": "npm",
    "id": "244243c5-61b7-46e7-a55e-7386af7f2387",
@@ -27922,5 +27933,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-18T00:35:41.727204+00:00"
+ "updated": "2026-12-18T06:33:10.522708+00:00"
 }
