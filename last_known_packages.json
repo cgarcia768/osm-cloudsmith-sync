@@ -7465,6 +7465,17 @@
     "1.1.0"
    ]
   },
+  "46388f7c-02c0-463b-8916-6b522e23b6e1": {
+   "format": "python",
+   "id": "46388f7c-02c0-463b-8916-6b522e23b6e1",
+   "last_updated": "2026-12-19T03:04:32.254815+00:00",
+   "legacy": false,
+   "name": "eth-seed-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22044",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "464a0370-d12b-4cbb-aa6f-276f6c6a5490": {
    "format": "npm",
    "id": "464a0370-d12b-4cbb-aa6f-276f6c6a5490",
@@ -9721,6 +9732,17 @@
    "name": "dowload_ebok_death_march_to_the_parallel_world_rhapsody_vol_1_by_hiro_ainana_w4s1c",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19709",
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "5e6ae977-38ff-4b47-b62b-d956abac4948": {
+   "format": "python",
+   "id": "5e6ae977-38ff-4b47-b62b-d956abac4948",
+   "last_updated": "2026-12-19T03:05:29.711866+00:00",
+   "legacy": false,
+   "name": "eth-keystore-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22043",
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -12991,6 +13013,17 @@
    "name": "marketing-mcp",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-16250",
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "7b9ade86-d2de-41d3-b532-ebca078349bd": {
+   "format": "python",
+   "id": "7b9ade86-d2de-41d3-b532-ebca078349bd",
+   "last_updated": "2026-12-19T03:06:20.869207+00:00",
+   "legacy": false,
+   "name": "eth-signer-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22045",
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -20491,6 +20524,17 @@
    "type": "package",
    "versions": []
   },
+  "c4aac84e-bb4d-4595-ab18-fd1051bfb6f9": {
+   "format": "python",
+   "id": "c4aac84e-bb4d-4595-ab18-fd1051bfb6f9",
+   "last_updated": "2026-12-19T03:35:11.548333+00:00",
+   "legacy": false,
+   "name": "walletconnect-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22051",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "c4b48160-be94-4390-848e-29a7ffcff0a6": {
    "format": "npm",
    "id": "c4b48160-be94-4390-848e-29a7ffcff0a6",
@@ -23649,6 +23693,17 @@
     "2.0.1"
    ]
   },
+  "e4f817f4-0e6f-4a30-a0b2-a4cd14265ab4": {
+   "format": "python",
+   "id": "e4f817f4-0e6f-4a30-a0b2-a4cd14265ab4",
+   "last_updated": "2026-12-19T03:01:44.035989+00:00",
+   "legacy": false,
+   "name": "py-eth-keystore",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22047",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "e4ff9605-ca5a-479a-8e14-6f55a3408950": {
    "format": "npm",
    "id": "e4ff9605-ca5a-479a-8e14-6f55a3408950",
@@ -25547,6 +25602,17 @@
    "legacy": false,
    "name": "sha-rust",
    "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "f4f62db0-6950-4e5a-aced-7a02c602053d": {
+   "format": "python",
+   "id": "f4f62db0-6950-4e5a-aced-7a02c602053d",
+   "last_updated": "2026-12-19T03:01:08.22268+00:00",
+   "legacy": false,
+   "name": "web3-wallet-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22052",
    "severity": "critical",
    "type": "package",
    "versions": []
@@ -28109,5 +28175,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-19T02:07:26.898137+00:00"
+ "updated": "2026-12-19T07:52:33.401930+00:00"
 }
