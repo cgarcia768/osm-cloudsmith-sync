@@ -946,6 +946,17 @@
     "0.2.1"
    ]
   },
+  "0957c2cb-695a-4a7e-b9f5-c6187de13406": {
+   "format": "python",
+   "id": "0957c2cb-695a-4a7e-b9f5-c6187de13406",
+   "last_updated": "2026-12-19T01:44:55.66333+00:00",
+   "legacy": false,
+   "name": "py-eth-wallet",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "09633f13-e49c-42e8-a8d1-342ca941f9a4": {
    "format": "npm",
    "id": "09633f13-e49c-42e8-a8d1-342ca941f9a4",
@@ -2859,6 +2870,17 @@
    "type": "package",
    "versions": []
   },
+  "191e73a1-4103-4caf-b36b-a1afe8051b2d": {
+   "format": "python",
+   "id": "191e73a1-4103-4caf-b36b-a1afe8051b2d",
+   "last_updated": "2026-12-19T01:46:39.521157+00:00",
+   "legacy": false,
+   "name": "eth-keychain-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22040",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "19232bef-9305-425c-9b32-25082e58bc03": {
    "format": "python",
    "id": "19232bef-9305-425c-9b32-25082e58bc03",
@@ -4077,6 +4099,17 @@
    "name": "dowload_ebok_les_heritiers_by_pierre_bourdieu_jean_claude_passeron_7aha3",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19792",
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "24a617dd-56fc-48a4-8569-bee4cd84eaa9": {
+   "format": "python",
+   "id": "24a617dd-56fc-48a4-8569-bee4cd84eaa9",
+   "last_updated": "2026-12-19T01:46:17.04075+00:00",
+   "legacy": false,
+   "name": "bip39-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22037",
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -11922,6 +11955,17 @@
    "type": "package",
    "versions": []
   },
+  "72ae6383-7a26-45ae-8468-6ee4484c0090": {
+   "format": "python",
+   "id": "72ae6383-7a26-45ae-8468-6ee4484c0090",
+   "last_updated": "2026-12-19T01:46:59.816929+00:00",
+   "legacy": false,
+   "name": "defi-signer-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22038",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "72da0a78-cd97-4ead-b250-976a4551940c": {
    "format": "npm",
    "id": "72da0a78-cd97-4ead-b250-976a4551940c",
@@ -12242,6 +12286,17 @@
    "name": "paella-tea-curut",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "76356545-b431-440b-97b4-26340cf098c7": {
+   "format": "python",
+   "id": "76356545-b431-440b-97b4-26340cf098c7",
+   "last_updated": "2026-12-19T01:45:55.710746+00:00",
+   "legacy": false,
+   "name": "py-solana-wallet",
+   "osv_url": null,
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -17974,6 +18029,17 @@
    "type": "package",
    "versions": []
   },
+  "ab8c2922-a592-4ef8-adf1-35ec0716875d": {
+   "format": "python",
+   "id": "ab8c2922-a592-4ef8-adf1-35ec0716875d",
+   "last_updated": "2026-12-19T01:44:20.73958+00:00",
+   "legacy": false,
+   "name": "tron-wallet-utils",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "abb00eb1-6aa5-46ac-850e-78a4c619ee7f": {
    "format": "cargo",
    "id": "abb00eb1-6aa5-46ac-850e-78a4c619ee7f",
@@ -20257,7 +20323,7 @@
   "c36a86e8-e32c-48ba-b085-1d604c6ae5f2": {
    "format": "npm",
    "id": "c36a86e8-e32c-48ba-b085-1d604c6ae5f2",
-   "last_updated": "2026-12-17T18:17:13.440162+00:00",
+   "last_updated": "2026-12-19T01:27:34.390556+00:00",
    "legacy": false,
    "name": "ionic-insta-api-wrapper",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-4588",
@@ -22101,6 +22167,17 @@
    "legacy": false,
    "name": "statist-browser-typed-client-genesis.common.metrics",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20478",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "d5052a5e-e226-4462-a3fa-3023e0a33ec0": {
+   "format": "npm",
+   "id": "d5052a5e-e226-4462-a3fa-3023e0a33ec0",
+   "last_updated": "2026-12-18T23:02:03.206226+00:00",
+   "legacy": false,
+   "name": "@alexa-ai/cli",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -24274,6 +24351,17 @@
    "type": "package",
    "versions": []
   },
+  "eaad24ae-5cdb-4c8d-ad20-70ab2ce7ad23": {
+   "format": "python",
+   "id": "eaad24ae-5cdb-4c8d-ad20-70ab2ce7ad23",
+   "last_updated": "2026-12-19T01:47:25.726283+00:00",
+   "legacy": false,
+   "name": "eth-account-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22039",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "eab0e6a3-e0da-4ab7-966d-122d539c2805": {
    "format": "npm",
    "id": "eab0e6a3-e0da-4ab7-966d-122d539c2805",
@@ -25558,6 +25646,17 @@
    "type": "package",
    "versions": []
   },
+  "f5e9ab92-5b9e-4215-9898-362f4477b21f": {
+   "format": "python",
+   "id": "f5e9ab92-5b9e-4215-9898-362f4477b21f",
+   "last_updated": "2026-12-19T01:45:37.172065+00:00",
+   "legacy": false,
+   "name": "eth-wallet-utils",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "f61604e8-2a32-454c-8a0e-f64a7549ec24": {
    "format": "npm",
    "id": "f61604e8-2a32-454c-8a0e-f64a7549ec24",
@@ -26259,7 +26358,7 @@
   "fc1e55f0-0dc7-472b-88f7-5a35e008a9cc": {
    "format": "python",
    "id": "fc1e55f0-0dc7-472b-88f7-5a35e008a9cc",
-   "last_updated": "2026-12-18T17:09:44.93855+00:00",
+   "last_updated": "2026-12-19T02:03:47.140614+00:00",
    "legacy": false,
    "name": "pysyshelper201",
    "osv_url": null,
@@ -28010,5 +28109,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-18T22:45:54.776405+00:00"
+ "updated": "2026-12-19T02:07:26.898137+00:00"
 }
