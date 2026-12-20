@@ -17083,6 +17083,17 @@
    "type": "package",
    "versions": []
   },
+  "a0a7e23e-4ac5-42bc-b5c0-0299c8fcad71": {
+   "format": "go",
+   "id": "a0a7e23e-4ac5-42bc-b5c0-0299c8fcad71",
+   "last_updated": "2026-12-20T22:06:40.587311+00:00",
+   "legacy": false,
+   "name": "satisfy-row-inf-edited.trycloudflare.com/zinj",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "a0d11df3-3921-4382-954a-7dce81af15e8": {
    "format": "python",
    "id": "a0d11df3-3921-4382-954a-7dce81af15e8",
@@ -28243,5 +28254,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-20T18:19:48.992287+00:00"
+ "updated": "2026-12-20T22:21:40.870331+00:00"
 }
