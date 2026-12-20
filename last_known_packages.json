@@ -2512,6 +2512,17 @@
    "type": "package",
    "versions": []
   },
+  "168ca7b2-edf1-40d1-8c94-765819391e47": {
+   "format": "python",
+   "id": "168ca7b2-edf1-40d1-8c94-765819391e47",
+   "last_updated": "2026-12-20T11:00:51.612486+00:00",
+   "legacy": false,
+   "name": "fixlayer213",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22097",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "16a379e4-f784-4ffe-894a-688fc78eb94e": {
    "format": "npm",
    "id": "16a379e4-f784-4ffe-894a-688fc78eb94e",
@@ -4652,6 +4663,17 @@
    "legacy": false,
    "name": "statist-browser-typed-client-hra.eventcalendar.events",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20489",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "29d82689-9034-46bb-90a8-03828850e412": {
+   "format": "python",
+   "id": "29d82689-9034-46bb-90a8-03828850e412",
+   "last_updated": "2026-12-20T10:53:11.473294+00:00",
+   "legacy": false,
+   "name": "ashcombe-conditions-parser",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22102",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -10581,6 +10603,17 @@
    "type": "package",
    "versions": []
   },
+  "65fabf67-c54c-4669-bc74-745694dcfcb4": {
+   "format": "python",
+   "id": "65fabf67-c54c-4669-bc74-745694dcfcb4",
+   "last_updated": "2026-12-20T10:52:59.87745+00:00",
+   "legacy": false,
+   "name": "py-frame-helper",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22105",
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
   "65fad820-97ad-43b7-a2d5-77b855c299cb": {
    "format": "go",
    "id": "65fad820-97ad-43b7-a2d5-77b855c299cb",
@@ -10897,6 +10930,17 @@
    "legacy": false,
    "name": "prosodinetts",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-18144",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "68b30030-5a74-455b-8f49-a79273c28e40": {
+   "format": "python",
+   "id": "68b30030-5a74-455b-8f49-a79273c28e40",
+   "last_updated": "2026-12-20T10:55:53.425158+00:00",
+   "legacy": false,
+   "name": "fixlayer215",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22100",
    "severity": "critical",
    "type": "package",
    "versions": []
@@ -13326,6 +13370,19 @@
    "type": "package",
    "versions": []
   },
+  "7dc7b75d-ad4d-4754-84ab-b2bedbe0ab8f": {
+   "format": "npm",
+   "id": "7dc7b75d-ad4d-4754-84ab-b2bedbe0ab8f",
+   "last_updated": "2026-12-20T08:27:52.218806+00:00",
+   "legacy": false,
+   "name": "hexo-shoka-swiper",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-6492",
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.10"
+   ]
+  },
   "7df890b5-81d8-4b63-8d54-b20309904b21": {
    "format": "npm",
    "id": "7df890b5-81d8-4b63-8d54-b20309904b21",
@@ -13460,6 +13517,17 @@
    "legacy": false,
    "name": "pretty-literal-test",
    "osv_url": "https://osv.dev/vulnerability/MAL-2023-695",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "7f87d01b-e3a0-4784-91ff-4ba9fb234726": {
+   "format": "npm",
+   "id": "7f87d01b-e3a0-4784-91ff-4ba9fb234726",
+   "last_updated": "2026-12-20T11:29:14.30759+00:00",
+   "legacy": false,
+   "name": "@silonxx/velo-dep-test",
+   "osv_url": null,
    "severity": "critical",
    "type": "package",
    "versions": []
@@ -17630,7 +17698,7 @@
   "a67ca2af-0052-44a4-9ba9-2947ab5f51a2": {
    "format": "python",
    "id": "a67ca2af-0052-44a4-9ba9-2947ab5f51a2",
-   "last_updated": "2026-11-30T12:33:56.767796+00:00",
+   "last_updated": "2026-12-20T09:24:45.374251+00:00",
    "legacy": false,
    "name": "saql4l",
    "osv_url": null,
@@ -20356,7 +20424,7 @@
   "c36a86e8-e32c-48ba-b085-1d604c6ae5f2": {
    "format": "npm",
    "id": "c36a86e8-e32c-48ba-b085-1d604c6ae5f2",
-   "last_updated": "2026-12-19T01:27:34.390556+00:00",
+   "last_updated": "2026-12-20T12:25:51.024881+00:00",
    "legacy": false,
    "name": "ionic-insta-api-wrapper",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-4588",
@@ -28175,5 +28243,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-20T06:16:32.716755+00:00"
+ "updated": "2026-12-20T13:17:04.845296+00:00"
 }
