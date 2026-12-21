@@ -46,6 +46,17 @@
     "0.9.1"
    ]
   },
+  "00a9e01c-3073-43b3-9624-f80cb6e688d0": {
+   "format": "python",
+   "id": "00a9e01c-3073-43b3-9624-f80cb6e688d0",
+   "last_updated": "2026-12-21T11:53:42.166818+00:00",
+   "legacy": false,
+   "name": "pyhrev221",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22154",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "00df4fbc-57be-4570-8263-6eb5ff563e1a": {
    "format": "npm",
    "id": "00df4fbc-57be-4570-8263-6eb5ff563e1a",
@@ -3805,6 +3816,17 @@
    "type": "package",
    "versions": []
   },
+  "2197dccf-a396-4134-9b14-0223c236fccf": {
+   "format": "python",
+   "id": "2197dccf-a396-4134-9b14-0223c236fccf",
+   "last_updated": "2026-12-21T11:55:52.191386+00:00",
+   "legacy": false,
+   "name": "pyhrev216",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22149",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "21acfb10-03a6-4ebd-846f-f07aeff8538e": {
    "format": "npm",
    "id": "21acfb10-03a6-4ebd-846f-f07aeff8538e",
@@ -6680,6 +6702,17 @@
    "type": "package",
    "versions": []
   },
+  "3fad1934-99fd-41e5-988a-21d17add9aa1": {
+   "format": "python",
+   "id": "3fad1934-99fd-41e5-988a-21d17add9aa1",
+   "last_updated": "2026-12-21T11:55:17.04669+00:00",
+   "legacy": false,
+   "name": "pyhrev214",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22147",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "3fcd4689-83fe-4e88-a5ed-0004eec51d54": {
    "format": "cargo",
    "id": "3fcd4689-83fe-4e88-a5ed-0004eec51d54",
@@ -7782,6 +7815,17 @@
     "1.0.0"
    ]
   },
+  "486cd1fc-b053-4ab6-82af-4204fd75dcc1": {
+   "format": "python",
+   "id": "486cd1fc-b053-4ab6-82af-4204fd75dcc1",
+   "last_updated": "2026-12-21T11:57:32.530306+00:00",
+   "legacy": false,
+   "name": "pyhrev219",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22152",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4877bf65-fdc8-4766-bb9e-da3841d59474": {
    "format": "npm",
    "id": "4877bf65-fdc8-4766-bb9e-da3841d59474",
@@ -8067,6 +8111,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "4c1f405e-fffe-4956-8cdf-c8ccf2aa3994": {
+   "format": "npm",
+   "id": "4c1f405e-fffe-4956-8cdf-c8ccf2aa3994",
+   "last_updated": "2026-12-21T17:02:18.49075+00:00",
+   "legacy": false,
+   "name": "yourtar-cli",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "2.2.1"
+   ]
   },
   "4c261a0a-5ad0-47a6-8d3a-c4445a462060": {
    "format": "python",
@@ -10581,6 +10638,17 @@
     "6.3.0"
    ]
   },
+  "65e736b8-3b81-47a2-b704-939c4dc2b03e": {
+   "format": "python",
+   "id": "65e736b8-3b81-47a2-b704-939c4dc2b03e",
+   "last_updated": "2026-12-21T11:58:55.014385+00:00",
+   "legacy": false,
+   "name": "pyhrev204",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22058",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "65e7ee38-354e-4740-be67-828e4fb3f41b": {
    "format": "npm",
    "id": "65e7ee38-354e-4740-be67-828e4fb3f41b",
@@ -10757,6 +10825,17 @@
    "legacy": false,
    "name": "mysten-metrics",
    "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "678a6684-a47e-4c55-b061-52b3777a77ca": {
+   "format": "python",
+   "id": "678a6684-a47e-4c55-b061-52b3777a77ca",
+   "last_updated": "2026-12-21T11:55:36.330162+00:00",
+   "legacy": false,
+   "name": "pyhrev215",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22148",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -12040,6 +12119,17 @@
    "name": "reliable_jaguar_replicate_automation",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "72dd5799-3e23-4fac-bff9-479a77136554": {
+   "format": "python",
+   "id": "72dd5799-3e23-4fac-bff9-479a77136554",
+   "last_updated": "2026-12-21T11:54:47.941592+00:00",
+   "legacy": false,
+   "name": "pyhrev222",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22155",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -13973,6 +14063,17 @@
     "5.0.3"
    ]
   },
+  "83f107d8-555f-49c8-a480-68a6cdf0a31c": {
+   "format": "npm",
+   "id": "83f107d8-555f-49c8-a480-68a6cdf0a31c",
+   "last_updated": "2026-12-21T18:21:24.547248+00:00",
+   "legacy": false,
+   "name": "@feng3d/webgpu",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "840e4108-0543-4fcc-8964-07c27c06b0f2": {
    "format": "php",
    "id": "840e4108-0543-4fcc-8964-07c27c06b0f2",
@@ -14696,6 +14797,17 @@
     "3.38.3",
     "3.38.5"
    ]
+  },
+  "8b923b82-e6d5-48e0-ac76-729441118fc5": {
+   "format": "python",
+   "id": "8b923b82-e6d5-48e0-ac76-729441118fc5",
+   "last_updated": "2026-12-21T11:57:18.717355+00:00",
+   "legacy": false,
+   "name": "pyhrev218",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22151",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "8ba827f4-7991-474d-9158-a5c4ddd1749e": {
    "format": "npm",
@@ -17188,6 +17300,17 @@
    "last_updated": "2026-11-18T18:53:17.694026+00:00",
    "legacy": false,
    "name": "cantarel",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "a1dd6d6d-e48b-410f-a271-5980d3ddc45e": {
+   "format": "ruby",
+   "id": "a1dd6d6d-e48b-410f-a271-5980d3ddc45e",
+   "last_updated": "2026-12-21T11:49:18.254035+00:00",
+   "legacy": false,
+   "name": "paultest69",
    "osv_url": null,
    "severity": "high",
    "type": "package",
@@ -20881,6 +21004,17 @@
    "type": "package",
    "versions": []
   },
+  "c757626a-867b-4cb9-9f92-44da7c00de27": {
+   "format": "python",
+   "id": "c757626a-867b-4cb9-9f92-44da7c00de27",
+   "last_updated": "2026-12-21T11:57:58.00629+00:00",
+   "legacy": false,
+   "name": "winsteal216",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22101",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c79bc859-eb10-4947-87ab-cc0b37d2147e": {
    "format": "npm",
    "id": "c79bc859-eb10-4947-87ab-cc0b37d2147e",
@@ -21608,6 +21742,17 @@
    "legacy": false,
    "name": "dowload_ebok_smiley_by_laurann_dohner_7okd1",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19846",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "cdfa4506-988f-4173-a6e3-851649269edc": {
+   "format": "python",
+   "id": "cdfa4506-988f-4173-a6e3-851649269edc",
+   "last_updated": "2026-12-21T11:58:35.097283+00:00",
+   "legacy": false,
+   "name": "pyhrev202",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22057",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -22468,6 +22613,17 @@
    "versions": [
     "2.2.0"
    ]
+  },
+  "d662839c-7bd1-4a38-a970-c98455d9f570": {
+   "format": "python",
+   "id": "d662839c-7bd1-4a38-a970-c98455d9f570",
+   "last_updated": "2026-12-21T11:57:04.453867+00:00",
+   "legacy": false,
+   "name": "pyhrev217",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22150",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "d66d7714-fac2-4e3c-8b73-85d23d3fd88f": {
    "format": "npm",
@@ -28254,5 +28410,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-21T08:51:34.245142+00:00"
+ "updated": "2026-12-21T18:55:20.916995+00:00"
 }
