@@ -22707,6 +22707,17 @@
    "type": "package",
    "versions": []
   },
+  "d59068b2-80d8-40dd-9fae-85ad7e5337e2": {
+   "format": "npm",
+   "id": "d59068b2-80d8-40dd-9fae-85ad7e5337e2",
+   "last_updated": "2026-12-23T08:03:36.701022+00:00",
+   "legacy": false,
+   "name": "@ntzckofficial/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21612",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "d5a6caba-ea7e-4530-bc38-c42c6209fed3": {
    "format": "npm",
    "id": "d5a6caba-ea7e-4530-bc38-c42c6209fed3",
@@ -26342,6 +26353,17 @@
     "3.0.6"
    ]
   },
+  "f74bd1e7-aff9-40ac-8b3a-9d617ae70f8a": {
+   "format": "npm",
+   "id": "f74bd1e7-aff9-40ac-8b3a-9d617ae70f8a",
+   "last_updated": "2026-12-23T08:05:01.795363+00:00",
+   "legacy": false,
+   "name": "davexbaileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20950",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "f78cfe47-157c-4c95-a6c8-31d61cfeaebf": {
    "format": "ruby",
    "id": "f78cfe47-157c-4c95-a6c8-31d61cfeaebf",
@@ -28643,5 +28665,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-23T02:17:36.887897+00:00"
+ "updated": "2026-12-23T09:56:37.153357+00:00"
 }
