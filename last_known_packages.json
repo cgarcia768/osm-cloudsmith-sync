@@ -574,6 +574,17 @@
     "0"
    ]
   },
+  "06347db6-9fc9-40be-a0f2-57304d3c5f8d": {
+   "format": "npm",
+   "id": "06347db6-9fc9-40be-a0f2-57304d3c5f8d",
+   "last_updated": "2026-12-22T22:14:38.749846+00:00",
+   "legacy": false,
+   "name": "@okkishops/social-cli-darwin-x64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "06386434-a7d7-4864-ab68-567b3bc048f6": {
    "format": "npm",
    "id": "06386434-a7d7-4864-ab68-567b3bc048f6",
@@ -3447,6 +3458,17 @@
    "type": "package",
    "versions": []
   },
+  "1e5a1971-1248-409f-ba31-b3c87b0580e0": {
+   "format": "npm",
+   "id": "1e5a1971-1248-409f-ba31-b3c87b0580e0",
+   "last_updated": "2026-12-22T22:14:41.261618+00:00",
+   "legacy": false,
+   "name": "@okkishops/social-cli-darwin-arm64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "1e68c213-3c36-4435-a736-4cffed42850f": {
    "format": "npm",
    "id": "1e68c213-3c36-4435-a736-4cffed42850f",
@@ -4091,6 +4113,17 @@
     "1.0.0"
    ]
   },
+  "24139506-b594-43b6-bc52-703dc2703bea": {
+   "format": "npm",
+   "id": "24139506-b594-43b6-bc52-703dc2703bea",
+   "last_updated": "2026-12-22T22:14:30.818915+00:00",
+   "legacy": false,
+   "name": "@okkishops/aireach-cli-linux-arm64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "24421734-6f22-48a3-98c7-b5e506082775": {
    "format": "npm",
    "id": "24421734-6f22-48a3-98c7-b5e506082775",
@@ -4731,6 +4764,17 @@
    "legacy": false,
    "name": "statist-browser-typed-client-forge.informer.events",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20475",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "2a1ae4f7-4a70-4526-9f88-5b4ce55cf49d": {
+   "format": "npm",
+   "id": "2a1ae4f7-4a70-4526-9f88-5b4ce55cf49d",
+   "last_updated": "2026-12-22T22:14:27.067505+00:00",
+   "legacy": false,
+   "name": "@okki-global/okki-claw",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -8312,6 +8356,17 @@
    "type": "package",
    "versions": []
   },
+  "4d18e1c7-8a81-4d9f-a25d-cc1e5433eefa": {
+   "format": "npm",
+   "id": "4d18e1c7-8a81-4d9f-a25d-cc1e5433eefa",
+   "last_updated": "2026-12-22T22:12:18.4683+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4d53a46e-e305-42ca-8076-fd2cd43de2bc": {
    "format": "ruby",
    "id": "4d53a46e-e305-42ca-8076-fd2cd43de2bc",
@@ -9398,6 +9453,17 @@
    "type": "package",
    "versions": []
   },
+  "5a93160a-5a6c-4a49-87d8-bddfe4827103": {
+   "format": "npm",
+   "id": "5a93160a-5a6c-4a49-87d8-bddfe4827103",
+   "last_updated": "2026-12-22T22:14:37.62025+00:00",
+   "legacy": false,
+   "name": "@okkishops/aireach-cli-darwin-arm64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "5ad00096-942b-4931-9264-3ea85d4b3963": {
    "format": "ruby",
    "id": "5ad00096-942b-4931-9264-3ea85d4b3963",
@@ -9632,6 +9698,17 @@
    "type": "package",
    "versions": []
   },
+  "5c705b0c-7ced-4e18-a465-0bd917d58d5f": {
+   "format": "npm",
+   "id": "5c705b0c-7ced-4e18-a465-0bd917d58d5f",
+   "last_updated": "2026-12-22T22:14:25.519005+00:00",
+   "legacy": false,
+   "name": "@okkishops/social-cli-win32-x64",
+   "osv_url": null,
+   "severity": "low",
+   "type": "package",
+   "versions": []
+  },
   "5c751762-281b-4680-8efa-be7fb9b962dd": {
    "format": "npm",
    "id": "5c751762-281b-4680-8efa-be7fb9b962dd",
@@ -9683,6 +9760,17 @@
    "legacy": false,
    "name": "pyhrev102",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-21943",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "5d705f71-88f3-4ff1-a638-0ee38a5f6f03": {
+   "format": "npm",
+   "id": "5d705f71-88f3-4ff1-a638-0ee38a5f6f03",
+   "last_updated": "2026-12-22T22:12:09.000358+00:00",
+   "legacy": false,
+   "name": "@okki-global/okki-go-taroball",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -10614,6 +10702,17 @@
    "type": "package",
    "versions": []
   },
+  "6599204d-bed2-492a-b2e5-6470793808c5": {
+   "format": "npm",
+   "id": "6599204d-bed2-492a-b2e5-6470793808c5",
+   "last_updated": "2026-12-22T22:12:17.348363+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-linux-x64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "65d75ab1-2ba4-46fe-83e5-64e0f19d5659": {
    "format": "npm",
    "id": "65d75ab1-2ba4-46fe-83e5-64e0f19d5659",
@@ -10836,6 +10935,17 @@
    "legacy": false,
    "name": "pyhrev215",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-22148",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "67cb48ad-9829-49d8-b108-0169c92f3578": {
+   "format": "npm",
+   "id": "67cb48ad-9829-49d8-b108-0169c92f3578",
+   "last_updated": "2026-12-22T22:14:28.256264+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-windows-x64",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -16102,6 +16212,17 @@
    "type": "package",
    "versions": []
   },
+  "97047c8e-c856-45d0-84bd-db95920dffd9": {
+   "format": "npm",
+   "id": "97047c8e-c856-45d0-84bd-db95920dffd9",
+   "last_updated": "2026-12-22T22:12:06.49945+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-darwin-arm64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "9707337c-c355-43cc-be55-cf4eae2212cd": {
    "format": "npm",
    "id": "9707337c-c355-43cc-be55-cf4eae2212cd",
@@ -16947,6 +17068,17 @@
    "type": "package",
    "versions": []
   },
+  "9efab6be-074d-49d8-acf2-7941f1b43f90": {
+   "format": "npm",
+   "id": "9efab6be-074d-49d8-acf2-7941f1b43f90",
+   "last_updated": "2026-12-22T22:14:29.40813+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-darwin-x64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "9f00e8ea-4d68-4758-982e-4a2b25b62240": {
    "format": "npm",
    "id": "9f00e8ea-4d68-4758-982e-4a2b25b62240",
@@ -17407,6 +17539,17 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "a282d9dd-1468-41c2-a7b7-0930fd94f653": {
+   "format": "npm",
+   "id": "a282d9dd-1468-41c2-a7b7-0930fd94f653",
+   "last_updated": "2026-12-22T22:12:07.83721+00:00",
+   "legacy": false,
+   "name": "@okkishops/aireach-cli",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "a2ddb059-a370-4da7-837d-3536f27e391b": {
    "format": "npm",
@@ -18196,6 +18339,17 @@
    "type": "package",
    "versions": []
   },
+  "aa4d2d23-8e65-43b2-bbdf-d366ba48927b": {
+   "format": "npm",
+   "id": "aa4d2d23-8e65-43b2-bbdf-d366ba48927b",
+   "last_updated": "2026-12-22T22:12:11.482984+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-mac-x64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "aa75c418-4b71-4003-9ec3-aa52c0d70afa": {
    "format": "npm",
    "id": "aa75c418-4b71-4003-9ec3-aa52c0d70afa",
@@ -18950,6 +19104,17 @@
    "type": "package",
    "versions": []
   },
+  "b2ddf511-de67-46bc-9220-d03bf61a8ef1": {
+   "format": "npm",
+   "id": "b2ddf511-de67-46bc-9220-d03bf61a8ef1",
+   "last_updated": "2026-12-22T22:14:39.927673+00:00",
+   "legacy": false,
+   "name": "@okkishops/aireach-cli-linux-x64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b2ead833-4407-427d-ba98-b0e97c3212b6": {
    "format": "python",
    "id": "b2ead833-4407-427d-ba98-b0e97c3212b6",
@@ -19497,6 +19662,17 @@
    "versions": [
     "v0.0.0-20221114155131-ce456191d71c"
    ]
+  },
+  "b8cbd0a0-3aec-44da-9ef7-35d43ba7c996": {
+   "format": "npm",
+   "id": "b8cbd0a0-3aec-44da-9ef7-35d43ba7c996",
+   "last_updated": "2026-12-22T22:12:13.838852+00:00",
+   "legacy": false,
+   "name": "@okki-global/okki-go",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "b8ce761b-45ab-43dc-a781-ecef29886a05": {
    "format": "python",
@@ -23508,6 +23684,17 @@
    "type": "package",
    "versions": []
   },
+  "e00e99d8-5296-40d1-9d2a-0d19cbaaca62": {
+   "format": "npm",
+   "id": "e00e99d8-5296-40d1-9d2a-0d19cbaaca62",
+   "last_updated": "2026-12-22T22:12:10.127626+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-windows-ia32",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "e071d28f-81a7-4bd8-885c-9b6e328639f3": {
    "format": "npm",
    "id": "e071d28f-81a7-4bd8-885c-9b6e328639f3",
@@ -23621,6 +23808,17 @@
    "last_updated": "2026-07-18T02:08:53.376505+00:00",
    "legacy": false,
    "name": "time_calibrator",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "e1e708a3-cd64-49be-bb4b-cf5e0bfafc6a": {
+   "format": "npm",
+   "id": "e1e708a3-cd64-49be-bb4b-cf5e0bfafc6a",
+   "last_updated": "2026-12-22T22:12:12.520029+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-linux-arm64",
    "osv_url": null,
    "severity": "high",
    "type": "package",
@@ -24876,6 +25074,17 @@
     "0"
    ]
   },
+  "ec4a8399-9a08-4646-acf1-db73f2da7dbb": {
+   "format": "npm",
+   "id": "ec4a8399-9a08-4646-acf1-db73f2da7dbb",
+   "last_updated": "2026-12-22T22:12:16.238198+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-mac-arm64",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ec4c03dd-4ad0-4736-829d-6adb0fb5af0a": {
    "format": "go",
    "id": "ec4c03dd-4ad0-4736-829d-6adb0fb5af0a",
@@ -25739,6 +25948,17 @@
    "name": "paystation-embed-app",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "f427c2a3-a970-46e0-9ed1-2820d7baec7d": {
+   "format": "npm",
+   "id": "f427c2a3-a970-46e0-9ed1-2820d7baec7d",
+   "last_updated": "2026-12-22T22:12:15.139196+00:00",
+   "legacy": false,
+   "name": "@okki-aireach/aireach-cli-win32",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -28423,5 +28643,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-22T21:57:11.067710+00:00"
+ "updated": "2026-12-23T02:17:36.887897+00:00"
 }
