@@ -3937,6 +3937,23 @@
    "type": "package",
    "versions": []
   },
+  "22412c76-2edc-4c5f-96c6-ff71a01e22b9": {
+   "format": "python",
+   "id": "22412c76-2edc-4c5f-96c6-ff71a01e22b9",
+   "last_updated": "2026-12-24T22:47:02.81135+00:00",
+   "legacy": false,
+   "name": "adalflow",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.1.5",
+    "1.1.6",
+    "1.1.7",
+    "1.1.8",
+    "1.1.9"
+   ]
+  },
   "225732fa-4da3-4bce-8476-347ebfdf8743": {
    "format": "npm",
    "id": "225732fa-4da3-4bce-8476-347ebfdf8743",
@@ -26072,6 +26089,17 @@
    "type": "package",
    "versions": []
   },
+  "f4ee127b-01e7-4c84-bd1b-3daea22acaf0": {
+   "format": "python",
+   "id": "f4ee127b-01e7-4c84-bd1b-3daea22acaf0",
+   "last_updated": "2026-12-24T22:47:18.518774+00:00",
+   "legacy": false,
+   "name": "adalflow-runtime",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "f4f62db0-6950-4e5a-aced-7a02c602053d": {
    "format": "python",
    "id": "f4f62db0-6950-4e5a-aced-7a02c602053d",
@@ -28665,5 +28693,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-24T17:43:00.653649+00:00"
+ "updated": "2026-12-24T22:51:56.054586+00:00"
 }
