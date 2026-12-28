@@ -254,6 +254,17 @@
     "v0.1.0"
    ]
   },
+  "02c93218-7f8b-473f-9e58-dc3cc7b3bb2c": {
+   "format": "npm",
+   "id": "02c93218-7f8b-473f-9e58-dc3cc7b3bb2c",
+   "last_updated": "2026-12-28T17:25:15.812679+00:00",
+   "legacy": false,
+   "name": "raster-svg",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22073",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "02cc6afc-998c-43ce-8e0d-2dd2e5c3a6e7": {
    "format": "npm",
    "id": "02cc6afc-998c-43ce-8e0d-2dd2e5c3a6e7",
@@ -2643,6 +2654,17 @@
    "name": "request-guard",
    "osv_url": null,
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "16f33b0c-179f-40fa-972f-de43b8964419": {
+   "format": "npm",
+   "id": "16f33b0c-179f-40fa-972f-de43b8964419",
+   "last_updated": "2026-12-28T17:26:42.029816+00:00",
+   "legacy": false,
+   "name": "raster-run",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22072",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -9133,6 +9155,17 @@
     "1.0.11"
    ]
   },
+  "51865108-f665-47ca-bec4-b2338ac43f58": {
+   "format": "npm",
+   "id": "51865108-f665-47ca-bec4-b2338ac43f58",
+   "last_updated": "2026-12-28T17:29:42.694265+00:00",
+   "legacy": false,
+   "name": "raster-decode",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22071",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "51a0b857-70ae-4808-8649-0f1cc41aeafa": {
    "format": "ruby",
    "id": "51a0b857-70ae-4808-8649-0f1cc41aeafa",
@@ -14664,6 +14697,17 @@
    "name": "dowload_ebok_bound_to_surrender_a_doms_of_genesis_novella_by_jenna_jacob_qisab",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19689",
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "81fb2991-920e-49ae-b998-c67ac47cca2e": {
+   "format": "npm",
+   "id": "81fb2991-920e-49ae-b998-c67ac47cca2e",
+   "last_updated": "2026-12-28T08:08:06.115109+00:00",
+   "legacy": false,
+   "name": "@retailrocketgroup/retailrocket-edit.post-transaction-vue-email-template-render",
+   "osv_url": null,
+   "severity": "medium",
    "type": "package",
    "versions": []
   },
@@ -30016,5 +30060,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-28T06:26:41.427821+00:00"
+ "updated": "2026-12-28T17:46:31.475813+00:00"
 }
