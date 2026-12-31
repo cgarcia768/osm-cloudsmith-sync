@@ -17505,7 +17505,7 @@
   "9b4d948f-a374-4d65-af43-5fecf8da309b": {
    "format": "npm",
    "id": "9b4d948f-a374-4d65-af43-5fecf8da309b",
-   "last_updated": "2026-12-14T09:39:47.571473+00:00",
+   "last_updated": "2026-12-31T09:45:50.20267+00:00",
    "legacy": false,
    "name": "@appsflyer/sdk-mcp-server",
    "osv_url": null,
@@ -30060,5 +30060,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-31T02:40:24.162279+00:00"
+ "updated": "2026-12-31T10:51:06.641401+00:00"
 }
