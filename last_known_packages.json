@@ -3278,6 +3278,17 @@
    "type": "package",
    "versions": []
   },
+  "1abdcdce-aa24-4f0f-8bfc-4d64dab4dd69": {
+   "format": "python",
+   "id": "1abdcdce-aa24-4f0f-8bfc-4d64dab4dd69",
+   "last_updated": "2026-12-31T17:21:51.190248+00:00",
+   "legacy": false,
+   "name": "metamask-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "1aeaef94-86fe-4e12-bc15-d1d7f08fec90": {
    "format": "npm",
    "id": "1aeaef94-86fe-4e12-bc15-d1d7f08fec90",
@@ -6835,6 +6846,17 @@
    "type": "package",
    "versions": []
   },
+  "3d0a2e58-dc33-4bbf-8a53-bd7090936717": {
+   "format": "python",
+   "id": "3d0a2e58-dc33-4bbf-8a53-bd7090936717",
+   "last_updated": "2026-12-31T17:19:14.941975+00:00",
+   "legacy": false,
+   "name": "tg-rizzu-sync",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22380",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "3d4336b8-259e-4a49-ba6e-9796ab8b12b8": {
    "format": "npm",
    "id": "3d4336b8-259e-4a49-ba6e-9796ab8b12b8",
@@ -7874,6 +7896,17 @@
    "name": "journey-test-helloshell",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-18124",
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "459a7498-33fd-4dfb-9d89-ad20c158589f": {
+   "format": "python",
+   "id": "459a7498-33fd-4dfb-9d89-ad20c158589f",
+   "last_updated": "2026-12-31T17:21:14.041747+00:00",
+   "legacy": false,
+   "name": "ishanx-helper",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -11643,6 +11676,17 @@
    "versions": [
     "7.2.1"
    ]
+  },
+  "683b61ff-9ac4-426f-b857-82a0fa8b7ca4": {
+   "format": "python",
+   "id": "683b61ff-9ac4-426f-b857-82a0fa8b7ca4",
+   "last_updated": "2026-12-31T17:22:06.241071+00:00",
+   "legacy": false,
+   "name": "phantom-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "68405a41-87f1-47ce-91a6-617b98266134": {
    "format": "npm",
@@ -20506,6 +20550,17 @@
    "type": "package",
    "versions": []
   },
+  "b73fe6c9-5b2a-4127-b3b4-d09aafc1c537": {
+   "format": "python",
+   "id": "b73fe6c9-5b2a-4127-b3b4-d09aafc1c537",
+   "last_updated": "2026-12-31T17:22:18.71532+00:00",
+   "legacy": false,
+   "name": "okx-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b7400e3c-0692-4623-8f61-93fa342a4b9c": {
    "format": "npm",
    "id": "b7400e3c-0692-4623-8f61-93fa342a4b9c",
@@ -20929,6 +20984,17 @@
    "versions": [
     "0.7.9999"
    ]
+  },
+  "bb282168-5284-4ce5-9581-e1ecf7621307": {
+   "format": "python",
+   "id": "bb282168-5284-4ce5-9581-e1ecf7621307",
+   "last_updated": "2026-12-31T17:22:31.929898+00:00",
+   "legacy": false,
+   "name": "rabby-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "bb49643b-bb89-4d51-ac29-c0e7d6fc05b9": {
    "format": "npm",
@@ -25061,6 +25127,17 @@
     "0.0.16-129",
     "0.0.16-130"
    ]
+  },
+  "e26016f1-2bf6-4838-b015-be9f361d1aec": {
+   "format": "python",
+   "id": "e26016f1-2bf6-4838-b015-be9f361d1aec",
+   "last_updated": "2026-12-31T17:20:36.668342+00:00",
+   "legacy": false,
+   "name": "ankitx-helper",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "e27c60f4-4592-44ee-b834-917556d296c8": {
    "format": "npm",
@@ -30060,5 +30137,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-31T10:51:06.641401+00:00"
+ "updated": "2026-12-31T18:43:33.045449+00:00"
 }
