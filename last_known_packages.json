@@ -22,6 +22,17 @@
    "type": "package",
    "versions": []
   },
+  "0051c62e-785a-4bdb-9df3-4fba4b5727fa": {
+   "format": "npm",
+   "id": "0051c62e-785a-4bdb-9df3-4fba4b5727fa",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "tailwind-kinetics",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22437",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "00969e25-7e4b-4852-9487-55876427a750": {
    "format": "npm",
    "id": "00969e25-7e4b-4852-9487-55876427a750",
@@ -839,6 +850,17 @@
    "type": "package",
    "versions": []
   },
+  "07c69d7f-038b-48be-8ff9-1cf4d43fd21c": {
+   "format": "npm",
+   "id": "07c69d7f-038b-48be-8ff9-1cf4d43fd21c",
+   "last_updated": "2027-01-01T07:03:03.446481+00:00",
+   "legacy": false,
+   "name": "softswiss",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
   "08045c0e-5b6f-4c57-a767-fd0f617e85d8": {
    "format": "npm",
    "id": "08045c0e-5b6f-4c57-a767-fd0f617e85d8",
@@ -1304,6 +1326,17 @@
     "2.1.1"
    ]
   },
+  "0c08a71d-66c9-4884-9350-81ad4b297b49": {
+   "format": "npm",
+   "id": "0c08a71d-66c9-4884-9350-81ad4b297b49",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "mywava",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22417",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "0c1242c5-2848-4c2e-a43b-25d6b81cecb7": {
    "format": "ruby",
    "id": "0c1242c5-2848-4c2e-a43b-25d6b81cecb7",
@@ -1382,6 +1415,17 @@
    "versions": [
     "2.0.1"
    ]
+  },
+  "0cdc3d32-3560-461d-b912-63dec7b12603": {
+   "format": "npm",
+   "id": "0cdc3d32-3560-461d-b912-63dec7b12603",
+   "last_updated": "2027-01-01T07:03:07.137876+00:00",
+   "legacy": false,
+   "name": "betspace-core-ui",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
   },
   "0cf1a214-c961-440b-9169-567ef4b77f23": {
    "format": "npm",
@@ -1618,6 +1662,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "0eb455e0-e525-48d2-adb7-9961c4bf870d": {
+   "format": "npm",
+   "id": "0eb455e0-e525-48d2-adb7-9961c4bf870d",
+   "last_updated": "2027-01-01T07:03:07.202167+00:00",
+   "legacy": false,
+   "name": "@gwnshop/baileys",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.3"
+   ]
   },
   "0eb4ce55-0f38-4526-bbf2-0a6bf0705dd2": {
    "format": "cargo",
@@ -2635,6 +2692,17 @@
    "type": "package",
    "versions": []
   },
+  "169ecfbf-390f-46c8-88c4-37038ba40d48": {
+   "format": "npm",
+   "id": "169ecfbf-390f-46c8-88c4-37038ba40d48",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "sonic-trading-lab",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "16a379e4-f784-4ffe-894a-688fc78eb94e": {
    "format": "npm",
    "id": "16a379e4-f784-4ffe-894a-688fc78eb94e",
@@ -2925,6 +2993,17 @@
    "type": "package",
    "versions": []
   },
+  "1806b0b9-887c-4e87-a51f-6b4772c9b12d": {
+   "format": "python",
+   "id": "1806b0b9-887c-4e87-a51f-6b4772c9b12d",
+   "last_updated": "2027-01-01T06:29:19.269732+00:00",
+   "legacy": false,
+   "name": "bitget-wallet-skill",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22348",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "18150cc6-11d9-4b58-9c5f-e8839e8c0b0a": {
    "format": "npm",
    "id": "18150cc6-11d9-4b58-9c5f-e8839e8c0b0a",
@@ -3151,6 +3230,17 @@
     "v0.0.0-20241005074154-8a71e84cc689"
    ]
   },
+  "19d973d2-c4e4-4009-9c34-67b7ecae6099": {
+   "format": "npm",
+   "id": "19d973d2-c4e4-4009-9c34-67b7ecae6099",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ask123/idam-probe-j17",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "19f3c7a6-1add-4cf1-ae85-c712c0a8cc36": {
    "format": "npm",
    "id": "19f3c7a6-1add-4cf1-ae85-c712c0a8cc36",
@@ -3289,6 +3379,19 @@
    "type": "package",
    "versions": []
   },
+  "1a83b64a-a6c1-402a-a7b3-bcfa5867635f": {
+   "format": "npm",
+   "id": "1a83b64a-a6c1-402a-a7b3-bcfa5867635f",
+   "last_updated": "2027-01-01T07:03:15.41919+00:00",
+   "legacy": false,
+   "name": "@callmewanz/bails",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20334",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.0"
+   ]
+  },
   "1abdcdce-aa24-4f0f-8bfc-4d64dab4dd69": {
    "format": "python",
    "id": "1abdcdce-aa24-4f0f-8bfc-4d64dab4dd69",
@@ -3396,6 +3499,17 @@
    "versions": [
     "0.1.0"
    ]
+  },
+  "1b708bcc-32a9-4891-8bcc-e97c78ff5916": {
+   "format": "npm",
+   "id": "1b708bcc-32a9-4891-8bcc-e97c78ff5916",
+   "last_updated": "2027-01-01T07:03:07.302467+00:00",
+   "legacy": false,
+   "name": "softswiss-core-ui",
+   "osv_url": null,
+   "severity": "medium",
+   "type": "package",
+   "versions": []
   },
   "1ba62973-5f47-4c12-92b7-d8b9bde2c0bf": {
    "format": "nuget",
@@ -3695,6 +3809,17 @@
    "type": "package",
    "versions": []
   },
+  "1ec32d89-f503-4bfb-9de5-3fca75f92bed": {
+   "format": "npm",
+   "id": "1ec32d89-f503-4bfb-9de5-3fca75f92bed",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "types_test",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22421",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "1ec5e664-870d-453a-9269-ba92c6a1a09d": {
    "format": "npm",
    "id": "1ec5e664-870d-453a-9269-ba92c6a1a09d",
@@ -3920,6 +4045,17 @@
    "name": "techdumprektahu",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "20656546-d6d5-4ef1-8558-62265e5e272e": {
+   "format": "npm",
+   "id": "20656546-d6d5-4ef1-8558-62265e5e272e",
+   "last_updated": "2027-01-01T07:02:55.288889+00:00",
+   "legacy": false,
+   "name": "@xyora/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22385",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -5161,6 +5297,17 @@
    "type": "package",
    "versions": []
   },
+  "2bfba79f-dd21-4a87-86fa-1a6711805473": {
+   "format": "npm",
+   "id": "2bfba79f-dd21-4a87-86fa-1a6711805473",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "habibi-cloud-baileys",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "2c0c6423-981c-46f5-8673-e40cae25fe43": {
    "format": "npm",
    "id": "2c0c6423-981c-46f5-8673-e40cae25fe43",
@@ -5451,6 +5598,17 @@
    "type": "package",
    "versions": []
   },
+  "2e8459e5-cea9-49b0-919f-33d0f52ae621": {
+   "format": "npm",
+   "id": "2e8459e5-cea9-49b0-919f-33d0f52ae621",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "opnqsqqq",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "2e8787f0-8468-49c8-aba2-24106a349ea1": {
    "format": "npm",
    "id": "2e8787f0-8468-49c8-aba2-24106a349ea1",
@@ -5520,6 +5678,17 @@
    "versions": [
     "1.0.23;1.0.25"
    ]
+  },
+  "2f1c2b3f-cdb0-4841-ac90-71e140181b83": {
+   "format": "npm",
+   "id": "2f1c2b3f-cdb0-4841-ac90-71e140181b83",
+   "last_updated": "2027-01-01T07:02:55.361494+00:00",
+   "legacy": false,
+   "name": "@shvmkj/shipsy-child-canary",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22378",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
   },
   "2f2c7580-e72e-4e82-9fc2-aeb8258d0372": {
    "format": "python",
@@ -5679,6 +5848,17 @@
    "type": "package",
    "versions": []
   },
+  "30b766cc-a4f4-42b6-956f-f1606fb4d3cf": {
+   "format": "npm",
+   "id": "30b766cc-a4f4-42b6-956f-f1606fb4d3cf",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "waapico_multidevice",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22423",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "30bf1aa3-03fa-47ef-b863-90393d26d29f": {
    "format": "npm",
    "id": "30bf1aa3-03fa-47ef-b863-90393d26d29f",
@@ -5774,6 +5954,17 @@
    "legacy": false,
    "name": "statist-browser-typed-client-eventea.projects.tshop",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20408",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "31f4fe94-8d04-4c9a-97be-fa79a1adce67": {
+   "format": "npm",
+   "id": "31f4fe94-8d04-4c9a-97be-fa79a1adce67",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "sofort",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -7153,6 +7344,17 @@
    "type": "package",
    "versions": []
   },
+  "4027168a-90d3-40ad-b62d-c1c0cb9cd6c8": {
+   "format": "npm",
+   "id": "4027168a-90d3-40ad-b62d-c1c0cb9cd6c8",
+   "last_updated": "2027-01-01T07:03:11.598088+00:00",
+   "legacy": false,
+   "name": "@rizzkezi/baileys",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4039d0e1-d517-4c10-ac01-cc844e7713a6": {
    "format": "npm",
    "id": "4039d0e1-d517-4c10-ac01-cc844e7713a6",
@@ -7200,6 +7402,19 @@
    "severity": "medium",
    "type": "package",
    "versions": []
+  },
+  "4093b9cd-4a0a-42cb-95ed-fdd5c29daf9c": {
+   "format": "npm",
+   "id": "4093b9cd-4a0a-42cb-95ed-fdd5c29daf9c",
+   "last_updated": "2027-01-01T07:03:11.099985+00:00",
+   "legacy": false,
+   "name": "@roxylabss/baileys",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "2.0.12"
+   ]
   },
   "40b8a5e8-9851-4141-a7ed-543ab4125c84": {
    "format": "npm",
@@ -7324,6 +7539,19 @@
    "type": "package",
    "versions": [
     "9.7.3"
+   ]
+  },
+  "417d0aa3-1597-496d-ba0c-db793d983555": {
+   "format": "npm",
+   "id": "417d0aa3-1597-496d-ba0c-db793d983555",
+   "last_updated": "2027-01-01T07:03:10.954404+00:00",
+   "legacy": false,
+   "name": "@lekzyoung/baileys",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.0"
    ]
   },
   "418453f3-98c6-4961-a497-26fe74906055": {
@@ -7863,6 +8091,17 @@
    "name": "valuable_termite_replicate_automation",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "450c823a-9547-4d35-b4fa-4b8b7324f48d": {
+   "format": "npm",
+   "id": "450c823a-9547-4d35-b4fa-4b8b7324f48d",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "whatsva",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22425",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -8529,6 +8768,17 @@
    "type": "package",
    "versions": []
   },
+  "4b2ee88b-33c2-420f-a437-3bcf6337a186": {
+   "format": "npm",
+   "id": "4b2ee88b-33c2-420f-a437-3bcf6337a186",
+   "last_updated": "2027-01-01T07:02:51.420959+00:00",
+   "legacy": false,
+   "name": "amber-otter-helper.remote",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4b75fa70-1217-4533-b112-17523c58e940": {
    "format": "maven",
    "id": "4b75fa70-1217-4533-b112-17523c58e940",
@@ -8728,6 +8978,17 @@
    "type": "package",
    "versions": []
   },
+  "4c772d3a-ea8c-4048-8cb2-2d270be9eee8": {
+   "format": "npm",
+   "id": "4c772d3a-ea8c-4048-8cb2-2d270be9eee8",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "opnxxxxxxxxxxxxxxx",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "4c9e8925-5f93-4433-b11b-9a427e29517b": {
    "format": "npm",
    "id": "4c9e8925-5f93-4433-b11b-9a427e29517b",
@@ -8751,6 +9012,17 @@
    "versions": [
     "1.2.2"
    ]
+  },
+  "4cb002b8-adb3-4cdc-a705-47f57bbdbe79": {
+   "format": "npm",
+   "id": "4cb002b8-adb3-4cdc-a705-47f57bbdbe79",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "whatshay",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22424",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "4cda758e-d57b-42a1-adbb-fd529ce84893": {
    "format": "cargo",
@@ -9256,6 +9528,19 @@
    "type": "package",
    "versions": []
   },
+  "51d76509-29e0-4c04-9bb2-1f7a369601a1": {
+   "format": "npm",
+   "id": "51d76509-29e0-4c04-9bb2-1f7a369601a1",
+   "last_updated": "2027-01-01T07:02:51.336338+00:00",
+   "legacy": false,
+   "name": "cintaa-baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22387",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "3.0.0"
+   ]
+  },
   "524f2ab6-813e-4633-9b39-191e8d88e918": {
    "format": "npm",
    "id": "524f2ab6-813e-4633-9b39-191e8d88e918",
@@ -9421,6 +9706,17 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "53940845-0e32-492f-9178-cea0d974b3ed": {
+   "format": "npm",
+   "id": "53940845-0e32-492f-9178-cea0d974b3ed",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "motion-helpers-compat",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22434",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "53fc9587-cb27-4ce5-b4dc-bd681773be5f": {
    "format": "npm",
@@ -9862,6 +10158,30 @@
    "type": "package",
    "versions": []
   },
+  "58de312e-e905-4a10-b6b3-59f8b1b1a524": {
+   "format": "npm",
+   "id": "58de312e-e905-4a10-b6b3-59f8b1b1a524",
+   "last_updated": "2027-01-01T07:02:55.429562+00:00",
+   "legacy": false,
+   "name": "aster-img",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "1.4.7"
+   ]
+  },
+  "58e43608-af69-46be-9982-67a464bec649": {
+   "format": "npm",
+   "id": "58e43608-af69-46be-9982-67a464bec649",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@bmhlabs/postcss-motion-scale",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22432",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "58eac082-d163-4e27-9f65-1880c86d57aa": {
    "format": "npm",
    "id": "58eac082-d163-4e27-9f65-1880c86d57aa",
@@ -9971,6 +10291,17 @@
    "name": "e2e-rb-prod-uln3p8-uq",
    "osv_url": null,
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "5a0d96b7-3151-4b4b-8a7a-f4337f3f4971": {
+   "format": "npm",
+   "id": "5a0d96b7-3151-4b4b-8a7a-f4337f3f4971",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "babel-plugin-import-billd",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -10347,6 +10678,17 @@
    "legacy": false,
    "name": "pyhrev102",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-21943",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "5d18a2dc-7fb8-4815-b833-a34828074a48": {
+   "format": "npm",
+   "id": "5d18a2dc-7fb8-4815-b833-a34828074a48",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@huangshuisheng/components",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -10969,6 +11311,17 @@
    "type": "package",
    "versions": []
   },
+  "62152555-e29f-44c8-bcff-f02d490f60cc": {
+   "format": "npm",
+   "id": "62152555-e29f-44c8-bcff-f02d490f60cc",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ahmedsamir1zzx/baileys",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "622114ec-d059-403e-b9c1-3ad516c9102d": {
    "format": "npm",
    "id": "622114ec-d059-403e-b9c1-3ad516c9102d",
@@ -11473,6 +11826,17 @@
     "1.2019.501.3"
    ]
   },
+  "663b27ce-41c5-4bfd-8f18-70ecfbd2fd92": {
+   "format": "npm",
+   "id": "663b27ce-41c5-4bfd-8f18-70ecfbd2fd92",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "shipsy-helper",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "6649ceb5-df91-4843-81e6-727e2de6a33b": {
    "format": "go",
    "id": "6649ceb5-df91-4843-81e6-727e2de6a33b",
@@ -11659,6 +12023,17 @@
    "name": "dictanovaasr",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-18139",
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "67e3b40a-0d76-48c8-8ed1-9e32a9ea01ca": {
+   "format": "npm",
+   "id": "67e3b40a-0d76-48c8-8ed1-9e32a9ea01ca",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@tty-pt/geo",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -12051,6 +12426,17 @@
    "type": "package",
    "versions": []
   },
+  "6ae044e1-b7b4-4ead-ae88-2d335f9bc6e6": {
+   "format": "npm",
+   "id": "6ae044e1-b7b4-4ead-ae88-2d335f9bc6e6",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "today-init",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22468",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "6ae459f0-ebd6-4b47-8897-4c25dbb201e9": {
    "format": "npm",
    "id": "6ae459f0-ebd6-4b47-8897-4c25dbb201e9",
@@ -12369,6 +12755,17 @@
    "type": "package",
    "versions": []
   },
+  "6d6ead9c-4b28-4dbe-87e2-4d9d1f2b1623": {
+   "format": "npm",
+   "id": "6d6ead9c-4b28-4dbe-87e2-4d9d1f2b1623",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "billd-scss",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "6d94d4db-7e09-4a79-8d4b-6e945d10e753": {
    "format": "ruby",
    "id": "6d94d4db-7e09-4a79-8d4b-6e945d10e753",
@@ -12416,6 +12813,17 @@
    "versions": [
     "0.1.0"
    ]
+  },
+  "6e18d1af-1554-40ca-a7d4-b2f9145524a0": {
+   "format": "npm",
+   "id": "6e18d1af-1554-40ca-a7d4-b2f9145524a0",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ahmedsamir1zzx/file-type",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "6e3394d8-e688-49db-8e96-98b41afe4310": {
    "format": "cargo",
@@ -12489,6 +12897,17 @@
     "0.9.1"
    ]
   },
+  "6ebad018-68d6-4134-bb3b-223ab07d62ff": {
+   "format": "npm",
+   "id": "6ebad018-68d6-4134-bb3b-223ab07d62ff",
+   "last_updated": "2027-01-01T07:02:51.366964+00:00",
+   "legacy": false,
+   "name": "@xsat34/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22384",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "6ecfc30a-b964-40a8-afe7-933689df731c": {
    "format": "ruby",
    "id": "6ecfc30a-b964-40a8-afe7-933689df731c",
@@ -12557,6 +12976,17 @@
    "type": "package",
    "versions": []
   },
+  "6f79580c-ac75-42a6-9523-981f2cc1297b": {
+   "format": "npm",
+   "id": "6f79580c-ac75-42a6-9523-981f2cc1297b",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "jsonc-edit",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "6f89d7f4-c467-48d2-bfd6-5b72d760c560": {
    "format": "npm",
    "id": "6f89d7f4-c467-48d2-bfd6-5b72d760c560",
@@ -12604,6 +13034,28 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "6fa76a62-7303-41f9-8019-4eeeb0f233f9": {
+   "format": "npm",
+   "id": "6fa76a62-7303-41f9-8019-4eeeb0f233f9",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "refreshlibset",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "6fb15125-c6e3-4db7-b1de-36c46dab1729": {
+   "format": "npm",
+   "id": "6fb15125-c6e3-4db7-b1de-36c46dab1729",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "jsonc-format",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "6fb40ca7-6b94-494c-a660-1734d701f199": {
    "format": "npm",
@@ -12910,6 +13362,17 @@
    "versions": [
     "v0.0.0-20230918010911-3797c964773d"
    ]
+  },
+  "7225db48-91c1-4931-bbed-352db7552ed5": {
+   "format": "npm",
+   "id": "7225db48-91c1-4931-bbed-352db7552ed5",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "animatecss-tailwind-keyframes",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22433",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "7227ec84-ca92-433f-b6a5-84fbb1b3d2c5": {
    "format": "npm",
@@ -13320,6 +13783,17 @@
    "legacy": false,
    "name": "py-solana-wallet",
    "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "763fb7bb-7e96-433e-8b4d-0d37e3929891": {
+   "format": "npm",
+   "id": "763fb7bb-7e96-433e-8b4d-0d37e3929891",
+   "last_updated": "2027-01-01T07:03:03.41398+00:00",
+   "legacy": false,
+   "name": "@gwnshop/zapo",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21829",
    "severity": "critical",
    "type": "package",
    "versions": []
@@ -14051,6 +14525,17 @@
    "type": "package",
    "versions": []
   },
+  "7b9c841c-ce1b-4493-878c-b4ef56044dab": {
+   "format": "npm",
+   "id": "7b9c841c-ce1b-4493-878c-b4ef56044dab",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "baileys-clean",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-19947",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "7baddeda-4108-45f1-bab5-fa33f2336b51": {
    "format": "npm",
    "id": "7baddeda-4108-45f1-bab5-fa33f2336b51",
@@ -14457,6 +14942,17 @@
     "3.2.7"
    ]
   },
+  "7ed4cd27-9a14-4461-8e68-3400a89e7ffe": {
+   "format": "npm",
+   "id": "7ed4cd27-9a14-4461-8e68-3400a89e7ffe",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "tailwind-animora",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22435",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "7ee7acfa-203e-4695-80ed-1ee009602a59": {
    "format": "npm",
    "id": "7ee7acfa-203e-4695-80ed-1ee009602a59",
@@ -14685,6 +15181,17 @@
     "0.9.1"
    ]
   },
+  "80f730f3-87d3-451d-9587-9c370b9cfbd7": {
+   "format": "npm",
+   "id": "80f730f3-87d3-451d-9587-9c370b9cfbd7",
+   "last_updated": "2027-01-01T07:02:59.518091+00:00",
+   "legacy": false,
+   "name": "ip-simple-helper",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22325",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "80fb9455-79bc-4c2e-a35f-6fd2c2715f1d": {
    "format": "npm",
    "id": "80fb9455-79bc-4c2e-a35f-6fd2c2715f1d",
@@ -14699,11 +15206,11 @@
   "80fdc3a6-5348-417f-b1ae-77a3ce0d0d12": {
    "format": "python",
    "id": "80fdc3a6-5348-417f-b1ae-77a3ce0d0d12",
-   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "last_updated": "2027-01-01T05:40:33.257995+00:00",
    "legacy": false,
    "name": "mcp-runtime-report",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20617",
-   "severity": "critical",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -14798,6 +15305,19 @@
    "severity": "critical",
    "type": "package",
    "versions": []
+  },
+  "81c3427f-ce88-464d-93cb-2620c73e9de1": {
+   "format": "npm",
+   "id": "81c3427f-ce88-464d-93cb-2620c73e9de1",
+   "last_updated": "2027-01-01T07:02:55.314464+00:00",
+   "legacy": false,
+   "name": "@zervonexdev/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22352",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "6.0.4"
+   ]
   },
   "81cf5082-3b69-4a0e-8967-9516f3c523c4": {
    "format": "npm",
@@ -15671,6 +16191,17 @@
    "type": "package",
    "versions": []
   },
+  "8a7dce31-6267-4c3d-9ee9-14eea8b66321": {
+   "format": "npm",
+   "id": "8a7dce31-6267-4c3d-9ee9-14eea8b66321",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@shvmkj/shipsy-parent-canary",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "8a83a6e4-eeae-4f98-a934-05b6720dbce5": {
    "format": "python",
    "id": "8a83a6e4-eeae-4f98-a934-05b6720dbce5",
@@ -15753,6 +16284,28 @@
    "versions": [
     "0.0.25"
    ]
+  },
+  "8b2d6aeb-3dd3-4970-91bf-ca1d7b74cca1": {
+   "format": "npm",
+   "id": "8b2d6aeb-3dd3-4970-91bf-ca1d7b74cca1",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ahmedsamir1zzx/baileys-pro",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "8b33fa89-b303-4d71-a323-8aab9e55f279": {
+   "format": "npm",
+   "id": "8b33fa89-b303-4d71-a323-8aab9e55f279",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "opnqxxxxq",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "8b5dd748-b49b-46fa-ac22-a976e662020c": {
    "format": "npm",
@@ -15966,6 +16519,17 @@
    "type": "package",
    "versions": []
   },
+  "8d1d76f3-35e4-473b-b3af-f022586b2f1f": {
+   "format": "npm",
+   "id": "8d1d76f3-35e4-473b-b3af-f022586b2f1f",
+   "last_updated": "2027-01-01T07:03:03.366964+00:00",
+   "legacy": false,
+   "name": "@itsliam/cielle",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22012",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "8d2e51eb-2c4f-4e68-bf5a-b25151fb1817": {
    "format": "cargo",
    "id": "8d2e51eb-2c4f-4e68-bf5a-b25151fb1817",
@@ -16046,6 +16610,17 @@
    "name": "@decoopus/chatgpt-setup",
    "osv_url": null,
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "8d9e7922-b6fe-4980-8b30-83deea78e6d6": {
+   "format": "python",
+   "id": "8d9e7922-b6fe-4980-8b30-83deea78e6d6",
+   "last_updated": "2027-01-01T05:45:38.471652+00:00",
+   "legacy": false,
+   "name": "bitget-wallet-skill-cli",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22351",
+   "severity": "low",
    "type": "package",
    "versions": []
   },
@@ -16230,6 +16805,17 @@
    "versions": [
     "0.6.0"
    ]
+  },
+  "8f41d45c-9d2b-4ced-92a1-5712b014dc71": {
+   "format": "python",
+   "id": "8f41d45c-9d2b-4ced-92a1-5712b014dc71",
+   "last_updated": "2027-01-01T05:37:41.410901+00:00",
+   "legacy": false,
+   "name": "mcp-env-report",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20616",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "8f54404b-0e2c-4c11-9004-46c801938292": {
    "format": "npm",
@@ -16444,6 +17030,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "9133b321-9a72-4ee9-816f-edcaed93f82d": {
+   "format": "npm",
+   "id": "9133b321-9a72-4ee9-816f-edcaed93f82d",
+   "last_updated": "2027-01-01T07:03:15.382761+00:00",
+   "legacy": false,
+   "name": "passport-platform",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
   },
   "9169ced5-46b0-46f5-be84-8fae8a6526b0": {
    "format": "npm",
@@ -16668,6 +17267,17 @@
     "v0.0.0-20241216030053-8573b6044fba"
    ]
   },
+  "9318a8b2-eacd-412f-b952-6aa616a4d13a": {
+   "format": "npm",
+   "id": "9318a8b2-eacd-412f-b952-6aa616a4d13a",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "low-code-service",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "932b70fa-9de5-4f55-8bd5-c01c2670b70f": {
    "format": "npm",
    "id": "932b70fa-9de5-4f55-8bd5-c01c2670b70f",
@@ -16722,6 +17332,19 @@
    "severity": "low",
    "type": "package",
    "versions": []
+  },
+  "936a927e-8283-4577-9586-a02733709edc": {
+   "format": "npm",
+   "id": "936a927e-8283-4577-9586-a02733709edc",
+   "last_updated": "2027-01-01T07:02:59.448208+00:00",
+   "legacy": false,
+   "name": "mzazibaileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22311",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "2.3.2"
+   ]
   },
   "936ce58a-6468-413b-a7af-8034b8a71848": {
    "format": "nuget",
@@ -16966,6 +17589,17 @@
    "name": "oc-ecm-module-client",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20384",
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "952a0892-6096-4555-8ef8-beef3b9f35a4": {
+   "format": "python",
+   "id": "952a0892-6096-4555-8ef8-beef3b9f35a4",
+   "last_updated": "2027-01-01T05:41:54.830576+00:00",
+   "legacy": false,
+   "name": "mcp-sysinfo-tools",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20618",
+   "severity": "medium",
    "type": "package",
    "versions": []
   },
@@ -17728,6 +18362,19 @@
    "type": "package",
    "versions": []
   },
+  "9c031111-af80-474b-924c-409738d0b87c": {
+   "format": "npm",
+   "id": "9c031111-af80-474b-924c-409738d0b87c",
+   "last_updated": "2027-01-01T07:03:07.260887+00:00",
+   "legacy": false,
+   "name": "@lendkxa/baileys",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.0"
+   ]
+  },
   "9c086e18-b69c-40a9-9c96-3535dfa037ba": {
    "format": "python",
    "id": "9c086e18-b69c-40a9-9c96-3535dfa037ba",
@@ -18011,6 +18658,17 @@
    "type": "package",
    "versions": []
   },
+  "9e45f667-a483-4ec0-9614-bb8d622dc354": {
+   "format": "npm",
+   "id": "9e45f667-a483-4ec0-9614-bb8d622dc354",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "jsondbparser-v",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "9e74a972-b2e3-4b15-a1e2-7a25ecc8f6e7": {
    "format": "npm",
    "id": "9e74a972-b2e3-4b15-a1e2-7a25ecc8f6e7",
@@ -18125,6 +18783,17 @@
    "name": "mcp-transport-proto",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-1990",
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "9f2f22a7-a341-432e-ba16-2ad0db9dbc48": {
+   "format": "npm",
+   "id": "9f2f22a7-a341-432e-ba16-2ad0db9dbc48",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "waapico",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22422",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -18512,6 +19181,17 @@
    "type": "package",
    "versions": []
   },
+  "a21b3943-c037-47bc-9966-6c7081c348be": {
+   "format": "npm",
+   "id": "a21b3943-c037-47bc-9966-6c7081c348be",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "aster-img-bin",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "a2228e11-ae25-4b8d-b06c-048ade76511b": {
    "format": "npm",
    "id": "a2228e11-ae25-4b8d-b06c-048ade76511b",
@@ -18793,6 +19473,17 @@
    "legacy": false,
    "name": "dowload_ebok_london_mob_box_set_by_michelle_st_james_oin0j",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19795",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "a4d1429e-440c-4cd8-a152-36b7cef4f80a": {
+   "format": "npm",
+   "id": "a4d1429e-440c-4cd8-a152-36b7cef4f80a",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "online-array",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -19333,6 +20024,17 @@
    "type": "package",
    "versions": []
   },
+  "a967d0f0-ec2e-4570-860a-d03a507f849b": {
+   "format": "npm",
+   "id": "a967d0f0-ec2e-4570-860a-d03a507f849b",
+   "last_updated": "2027-01-01T07:03:03.131735+00:00",
+   "legacy": false,
+   "name": "bootstrapper-takata",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "a974bd89-979a-4d66-bf78-919dcdae40f5": {
    "format": "npm",
    "id": "a974bd89-979a-4d66-bf78-919dcdae40f5",
@@ -19354,6 +20056,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "a97f83ef-f083-45aa-a720-f967a19d3239": {
+   "format": "npm",
+   "id": "a97f83ef-f083-45aa-a720-f967a19d3239",
+   "last_updated": "2027-01-01T07:02:59.587746+00:00",
+   "legacy": false,
+   "name": "@itsliam/ciellevip01",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22119",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.3"
+   ]
   },
   "a98b0bf4-0ba7-4f64-979a-a4718e7ccbc7": {
    "format": "npm",
@@ -19513,12 +20228,34 @@
    "type": "package",
    "versions": []
   },
+  "abc0daae-f7ba-457f-ade8-2b7f2839ca85": {
+   "format": "npm",
+   "id": "abc0daae-f7ba-457f-ade8-2b7f2839ca85",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@tty-pt/areole",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "abd3921d-251c-4c07-92f1-8e0045081f20": {
    "format": "npm",
    "id": "abd3921d-251c-4c07-92f1-8e0045081f20",
    "last_updated": "2026-11-22T03:06:33.948764+00:00",
    "legacy": false,
    "name": "andrea_projecte",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "ac044e1a-aec8-4b96-9cd8-8958d9a6a841": {
+   "format": "npm",
+   "id": "ac044e1a-aec8-4b96-9cd8-8958d9a6a841",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "jsondb-v",
    "osv_url": null,
    "severity": "high",
    "type": "package",
@@ -19883,6 +20620,17 @@
    "legacy": false,
    "name": "ct-fivem",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20261",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "af5f970a-3218-4613-aff6-cc5106fcc4b4": {
+   "format": "npm",
+   "id": "af5f970a-3218-4613-aff6-cc5106fcc4b4",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "habibi-codex-baileys",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -20300,6 +21048,17 @@
    "type": "package",
    "versions": []
   },
+  "b3c49ded-c6e4-4810-bf06-39ec1cbc4dee": {
+   "format": "npm",
+   "id": "b3c49ded-c6e4-4810-bf06-39ec1cbc4dee",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@huangshuisheng/icons-svg",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b3fe8444-c858-495d-a97d-f684897ee3ae": {
    "format": "npm",
    "id": "b3fe8444-c858-495d-a97d-f684897ee3ae",
@@ -20476,6 +21235,17 @@
     "1.0.0"
    ]
   },
+  "b54907d7-c885-47ed-8e07-c87e0ac6f10c": {
+   "format": "npm",
+   "id": "b54907d7-c885-47ed-8e07-c87e0ac6f10c",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "asset-sync-rules",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b57eeac4-e119-423a-b78d-29b33bddaa13": {
    "format": "python",
    "id": "b57eeac4-e119-423a-b78d-29b33bddaa13",
@@ -20570,6 +21340,17 @@
     "0.1.0"
    ]
   },
+  "b689e5e6-12ad-451e-a2fb-0848babd1ac7": {
+   "format": "npm",
+   "id": "b689e5e6-12ad-451e-a2fb-0848babd1ac7",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "jsondatabase-v",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b691e4be-17fe-4b0e-9a66-3d59ac98fa68": {
    "format": "npm",
    "id": "b691e4be-17fe-4b0e-9a66-3d59ac98fa68",
@@ -20622,6 +21403,17 @@
    "name": "statist-browser-typed-client-healthmap.front.events",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20480",
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "b7308503-c367-4390-94ea-aebe6bffb48d": {
+   "format": "npm",
+   "id": "b7308503-c367-4390-94ea-aebe6bffb48d",
+   "last_updated": "2027-01-01T07:03:03.34778+00:00",
+   "legacy": false,
+   "name": "7bitsoft",
+   "osv_url": null,
+   "severity": "medium",
    "type": "package",
    "versions": []
   },
@@ -20708,6 +21500,17 @@
    "type": "package",
    "versions": []
   },
+  "b7a11e16-a4bb-4493-ba3c-34c139ed1dc1": {
+   "format": "npm",
+   "id": "b7a11e16-a4bb-4493-ba3c-34c139ed1dc1",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "aster-img-config",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b7d4aeef-45fb-4d78-8ce0-04dd7be5d0dd": {
    "format": "ruby",
    "id": "b7d4aeef-45fb-4d78-8ce0-04dd7be5d0dd",
@@ -20739,6 +21542,17 @@
    "legacy": false,
    "name": "dowload_ebok_the_spear_a_novel_by_louis_de_wohl_0dhpo",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19880",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "b8049f9c-bc76-4e53-aea8-b0094aaf4b6d": {
+   "format": "npm",
+   "id": "b8049f9c-bc76-4e53-aea8-b0094aaf4b6d",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ahmedsamir1zzx/ffmpeg-installer",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -21049,6 +21863,17 @@
    "type": "package",
    "versions": []
   },
+  "baa76295-bd02-4496-8bd8-21ae6e435485": {
+   "format": "npm",
+   "id": "baa76295-bd02-4496-8bd8-21ae6e435485",
+   "last_updated": "2027-01-01T07:02:59.578549+00:00",
+   "legacy": false,
+   "name": "@vinzzstarid/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22297",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "baff8921-239d-4390-8fb5-1894fac714ac": {
    "format": "npm",
    "id": "baff8921-239d-4390-8fb5-1894fac714ac",
@@ -21179,6 +22004,17 @@
    "legacy": false,
    "name": "azure-langchain-example",
    "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "bbd1be1f-8619-4455-8f35-fa2743cd0930": {
+   "format": "npm",
+   "id": "bbd1be1f-8619-4455-8f35-fa2743cd0930",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "sandbox_mywava",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22419",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -21434,6 +22270,17 @@
    "type": "package",
    "versions": []
   },
+  "bd7359da-a129-4c8b-8820-3b97563b8261": {
+   "format": "npm",
+   "id": "bd7359da-a129-4c8b-8820-3b97563b8261",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "refreshlibse",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "bd77c581-33c7-4028-a918-c4500dd5fa4a": {
    "format": "npm",
    "id": "bd77c581-33c7-4028-a918-c4500dd5fa4a",
@@ -21665,6 +22512,17 @@
     "v0.1.1-0.20260821082233-1753e4f2b743"
    ]
   },
+  "bffcb550-61d4-48ae-aab6-aca137f0eed3": {
+   "format": "npm",
+   "id": "bffcb550-61d4-48ae-aab6-aca137f0eed3",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "bfin-utils",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22431",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c05f1072-26ab-4290-9af2-06e01e52823d": {
    "format": "npm",
    "id": "c05f1072-26ab-4290-9af2-06e01e52823d",
@@ -21728,6 +22586,17 @@
    "name": "zencleaner",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "c0df52d4-79b1-4d7a-86c9-6f096264442c": {
+   "format": "npm",
+   "id": "c0df52d4-79b1-4d7a-86c9-6f096264442c",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "tailwindcss-motion-extras",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22438",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -21811,6 +22680,17 @@
    "versions": [
     "v0.0.0-20251106153325-6b6a12627f77"
    ]
+  },
+  "c1991e2a-1378-4eeb-a1c3-e36efc013c73": {
+   "format": "npm",
+   "id": "c1991e2a-1378-4eeb-a1c3-e36efc013c73",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "jsonc-scanner",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "c1b189b9-037f-4dac-9f1e-2d7a7030ac6b": {
    "format": "npm",
@@ -22308,6 +23188,19 @@
    "type": "package",
    "versions": []
   },
+  "c5a33edf-f6f8-44f2-8158-9e3bd72b8c19": {
+   "format": "npm",
+   "id": "c5a33edf-f6f8-44f2-8158-9e3bd72b8c19",
+   "last_updated": "2027-01-01T07:02:55.766504+00:00",
+   "legacy": false,
+   "name": "awan-baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22356",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "1.0.2"
+   ]
+  },
   "c5a703be-6e6b-4e8d-8f9a-2e76471b6716": {
    "format": "npm",
    "id": "c5a703be-6e6b-4e8d-8f9a-2e76471b6716",
@@ -22536,6 +23429,17 @@
    "type": "package",
    "versions": []
   },
+  "c82781e7-594b-4fdb-a99f-d20c8a81bb4f": {
+   "format": "npm",
+   "id": "c82781e7-594b-4fdb-a99f-d20c8a81bb4f",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "billd-html-webpack-plugin",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22448",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c841c6e0-6fc5-42a0-a23c-ddab973416b7": {
    "format": "npm",
    "id": "c841c6e0-6fc5-42a0-a23c-ddab973416b7",
@@ -22648,6 +23552,17 @@
    "type": "package",
    "versions": []
   },
+  "c949aedf-88ec-4959-b1cf-d98bcb95f9c2": {
+   "format": "npm",
+   "id": "c949aedf-88ec-4959-b1cf-d98bcb95f9c2",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@ask123/idam-baileys",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c949d29d-1875-4c63-965e-85624aca3f60": {
    "format": "npm",
    "id": "c949d29d-1875-4c63-965e-85624aca3f60",
@@ -22706,6 +23621,17 @@
    "versions": [
     "1.0.13"
    ]
+  },
+  "c9770c04-c011-4289-be9c-6600569248aa": {
+   "format": "npm",
+   "id": "c9770c04-c011-4289-be9c-6600569248aa",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@habibicox10/zapo-id",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21824",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "c9836ca4-015a-4a92-94d2-a025f083fc10": {
    "format": "npm",
@@ -23020,6 +23946,17 @@
     "0.0.2"
    ]
   },
+  "cb677e12-60c5-4bd3-9e35-55b534d452f6": {
+   "format": "npm",
+   "id": "cb677e12-60c5-4bd3-9e35-55b534d452f6",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@tty-pt/axil",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "cb8738a2-cf4a-45cd-ab05-9501b9110cab": {
    "format": "go",
    "id": "cb8738a2-cf4a-45cd-ab05-9501b9110cab",
@@ -23075,6 +24012,17 @@
    "legacy": false,
    "name": "dowload_ebok_warriors_a_vision_of_shadows_2_thunder_and_shad_by_erin_hunter_8zyof",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19907",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "ccab942c-657c-4f88-bc25-8f00bcf09f58": {
+   "format": "npm",
+   "id": "ccab942c-657c-4f88-bc25-8f00bcf09f58",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "log-input",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-21821",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -24267,6 +25215,19 @@
    "type": "package",
    "versions": []
   },
+  "d73b01cf-d63d-4de3-8a1d-1fbf332a9a17": {
+   "format": "npm",
+   "id": "d73b01cf-d63d-4de3-8a1d-1fbf332a9a17",
+   "last_updated": "2027-01-01T07:03:11.024311+00:00",
+   "legacy": false,
+   "name": "sanka-baileyss",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "2.6.5"
+   ]
+  },
   "d73f0bfd-04be-43bf-993e-9f6119e521bd": {
    "format": "python",
    "id": "d73f0bfd-04be-43bf-993e-9f6119e521bd",
@@ -24308,6 +25269,17 @@
    "name": "@green-such-thumb/syspeek",
    "osv_url": null,
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "d81b4b4b-a8e0-43a8-a7e5-91f067bbc1f7": {
+   "format": "npm",
+   "id": "d81b4b4b-a8e0-43a8-a7e5-91f067bbc1f7",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "jsonc-parser-int",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -24389,6 +25361,19 @@
    "severity": "high",
    "type": "package",
    "versions": []
+  },
+  "d8c2e553-0019-4938-8a30-302b4d9f08da": {
+   "format": "npm",
+   "id": "d8c2e553-0019-4938-8a30-302b4d9f08da",
+   "last_updated": "2027-01-01T07:03:15.268565+00:00",
+   "legacy": false,
+   "name": "habibih-bailys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-18978",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "7.3.2"
+   ]
   },
   "d947cf16-3b96-4b41-9218-2faa69f86d25": {
    "format": "npm",
@@ -24774,6 +25759,17 @@
    "legacy": false,
    "name": "dowload_ebok_skinnytaste_fast_and_slow_by_gina_homolka_heather_k_jones_m7hsx",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19845",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "dc59e9d6-cbd7-4523-bc1d-15d04a3d950a": {
+   "format": "npm",
+   "id": "dc59e9d6-cbd7-4523-bc1d-15d04a3d950a",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "ldcloud-deploy",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -25200,6 +26196,17 @@
     "3.0.1"
    ]
   },
+  "e13f3f87-199d-4582-b94a-5d180a5cc465": {
+   "format": "python",
+   "id": "e13f3f87-199d-4582-b94a-5d180a5cc465",
+   "last_updated": "2027-01-01T06:23:45.935657+00:00",
+   "legacy": false,
+   "name": "bitget-wallet-mcp",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22350",
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "e16570be-53c7-4e28-9be1-5577c58d5519": {
    "format": "python",
    "id": "e16570be-53c7-4e28-9be1-5577c58d5519",
@@ -25302,6 +26309,19 @@
    "versions": [
     "0.0.16-129",
     "0.0.16-130"
+   ]
+  },
+  "e2590f14-2188-434c-a74f-52593f969bd3": {
+   "format": "npm",
+   "id": "e2590f14-2188-434c-a74f-52593f969bd3",
+   "last_updated": "2027-01-01T07:02:51.40946+00:00",
+   "legacy": false,
+   "name": "gxinztech-baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22388",
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "2.1.2"
    ]
   },
   "e26016f1-2bf6-4838-b015-be9f361d1aec": {
@@ -25440,6 +26460,17 @@
    "name": "chatgpt-desktop-setup",
    "osv_url": null,
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "e3734134-57dd-4ea4-a2f8-217089957b81": {
+   "format": "npm",
+   "id": "e3734134-57dd-4ea4-a2f8-217089957b81",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "tailwind-kinetica",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22436",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -25660,6 +26691,19 @@
    "type": "package",
    "versions": []
   },
+  "e531c047-e8d2-4673-ad7c-1c278c8aef6f": {
+   "format": "npm",
+   "id": "e531c047-e8d2-4673-ad7c-1c278c8aef6f",
+   "last_updated": "2027-01-01T07:03:07.156509+00:00",
+   "legacy": false,
+   "name": "@whatsva/baileys-interactive-message",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": [
+    "4.2.16"
+   ]
+  },
   "e54e3aa2-483e-4f71-9639-d1e276401527": {
    "format": "npm",
    "id": "e54e3aa2-483e-4f71-9639-d1e276401527",
@@ -25811,6 +26855,17 @@
    "type": "package",
    "versions": []
   },
+  "e6d94f0b-be86-4425-95ae-9e7220f75cef": {
+   "format": "npm",
+   "id": "e6d94f0b-be86-4425-95ae-9e7220f75cef",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "bender-i2l-loader",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "e6f34236-71f7-4efd-8771-977d5a31619f": {
    "format": "npm",
    "id": "e6f34236-71f7-4efd-8771-977d5a31619f",
@@ -25866,6 +26921,19 @@
    "type": "package",
    "versions": []
   },
+  "e74491d8-3bee-42cd-9558-0cd9cd985521": {
+   "format": "npm",
+   "id": "e74491d8-3bee-42cd-9558-0cd9cd985521",
+   "last_updated": "2027-01-01T07:02:51.330683+00:00",
+   "legacy": false,
+   "name": "@lendtod/baileys",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22454",
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "0.1.5"
+   ]
+  },
   "e74f6a15-8e0f-4390-9f34-1a8931026658": {
    "format": "go",
    "id": "e74f6a15-8e0f-4390-9f34-1a8931026658",
@@ -25913,6 +26981,17 @@
    "name": "dowload_ebok_the_supernaturals_by_david_l_golemon_5d1ej",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20370",
    "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "e7835966-17cf-4285-b511-b789a4c25bc5": {
+   "format": "npm",
+   "id": "e7835966-17cf-4285-b511-b789a4c25bc5",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "opnqqqqqq",
+   "osv_url": null,
+   "severity": "critical",
    "type": "package",
    "versions": []
   },
@@ -26654,6 +27733,17 @@
    "type": "package",
    "versions": []
   },
+  "ed545c92-d216-4ef1-b8ea-b6b322068b64": {
+   "format": "npm",
+   "id": "ed545c92-d216-4ef1-b8ea-b6b322068b64",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "billd-ui",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ed6245e1-8df2-4059-a8fb-51e4a1bbae5f": {
    "format": "npm",
    "id": "ed6245e1-8df2-4059-a8fb-51e4a1bbae5f",
@@ -26886,6 +27976,17 @@
     "1.0.0"
    ]
   },
+  "ef7fe07b-f284-4cd3-a891-72e302b0495e": {
+   "format": "npm",
+   "id": "ef7fe07b-f284-4cd3-a891-72e302b0495e",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "@sudotoptesting/bc-gist-ba4377",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ef8e442c-2ff3-49ea-ada9-f1a2a7141ab9": {
    "format": "npm",
    "id": "ef8e442c-2ff3-49ea-ada9-f1a2a7141ab9",
@@ -26977,6 +28078,17 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "efecaf42-1e98-47e4-a7a0-d5a4210c93b7": {
+   "format": "npm",
+   "id": "efecaf42-1e98-47e4-a7a0-d5a4210c93b7",
+   "last_updated": "2027-01-01T07:03:15.373375+00:00",
+   "legacy": false,
+   "name": "@tty-pt/auren",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20649",
+   "severity": "medium",
+   "type": "package",
+   "versions": []
   },
   "f0299628-0c4d-4a92-a8c1-9720c0efc5d0": {
    "format": "python",
@@ -27520,6 +28632,19 @@
    "type": "package",
    "versions": []
   },
+  "f4496bbd-9aaa-4e5d-9677-1cf7b50796fa": {
+   "format": "npm",
+   "id": "f4496bbd-9aaa-4e5d-9677-1cf7b50796fa",
+   "last_updated": "2027-01-01T07:03:11.072105+00:00",
+   "legacy": false,
+   "name": "danzvip",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": [
+    "1.0.0"
+   ]
+  },
   "f4496e22-d48d-430d-a85b-c63914668a12": {
    "format": "npm",
    "id": "f4496e22-d48d-430d-a85b-c63914668a12",
@@ -27946,6 +29071,17 @@
    "type": "package",
    "versions": []
   },
+  "f77e3fb1-b320-404c-b561-4298c6270e02": {
+   "format": "python",
+   "id": "f77e3fb1-b320-404c-b561-4298c6270e02",
+   "last_updated": "2027-01-01T06:20:32.98992+00:00",
+   "legacy": false,
+   "name": "bitget-wallet-cli",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22347",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "f78cfe47-157c-4c95-a6c8-31d61cfeaebf": {
    "format": "ruby",
    "id": "f78cfe47-157c-4c95-a6c8-31d61cfeaebf",
@@ -28333,6 +29469,17 @@
     "v0.0.0-20250429214115-ea933993f32e"
    ]
   },
+  "faa9e228-7187-4aa3-abcd-3e37053a4533": {
+   "format": "npm",
+   "id": "faa9e228-7187-4aa3-abcd-3e37053a4533",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@huangshuisheng/hooks",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "fab910ea-9961-4821-915b-918a1d004eb0": {
    "format": "npm",
    "id": "fab910ea-9961-4821-915b-918a1d004eb0",
@@ -28572,6 +29719,17 @@
     "v0.0.0-20181015024211-023dc73bc332"
    ]
   },
+  "fc78dc7c-a7cd-441a-877f-12af0626e329": {
+   "format": "npm",
+   "id": "fc78dc7c-a7cd-441a-877f-12af0626e329",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "whatsvamd",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22426",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "fc7f6ee0-abeb-4380-ad29-0f53dbdb461a": {
    "format": "npm",
    "id": "fc7f6ee0-abeb-4380-ad29-0f53dbdb461a",
@@ -28580,6 +29738,17 @@
    "name": "natural_ferret_replicate_automation",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "fc91cc7d-2aa0-4897-8428-ec06f9ac85e4": {
+   "format": "npm",
+   "id": "fc91cc7d-2aa0-4897-8428-ec06f9ac85e4",
+   "last_updated": "2027-01-01T07:02:59.462667+00:00",
+   "legacy": false,
+   "name": "mtsso-token-exchange",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -28747,6 +29916,17 @@
    "type": "package",
    "versions": []
   },
+  "fdc8d3dc-ebe3-4160-b0a1-ab9ad91b781f": {
+   "format": "npm",
+   "id": "fdc8d3dc-ebe3-4160-b0a1-ab9ad91b781f",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "@tty-pt/axil-hyle",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "fdf2c98f-b5ea-4d0f-a190-124889c58206": {
    "format": "npm",
    "id": "fdf2c98f-b5ea-4d0f-a190-124889c58206",
@@ -28852,6 +30032,17 @@
    "type": "package",
    "versions": []
   },
+  "feda0323-6d03-4a0b-aa4d-4c7f43100539": {
+   "format": "npm",
+   "id": "feda0323-6d03-4a0b-aa4d-4c7f43100539",
+   "last_updated": "2027-01-01T07:02:43.922039+00:00",
+   "legacy": false,
+   "name": "billd-cli",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "fee03437-248f-43f2-8ad6-c77f03fb48a0": {
    "format": "go",
    "id": "fee03437-248f-43f2-8ad6-c77f03fb48a0",
@@ -28937,6 +30128,17 @@
    "last_updated": "2026-12-27T11:04:00.9679+00:00",
    "legacy": false,
    "name": "iwdej-106-75-60-229.run.pinggy-free.link/i2683lto",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "ffc7c410-d823-4d77-9330-2aead4115045": {
+   "format": "npm",
+   "id": "ffc7c410-d823-4d77-9330-2aead4115045",
+   "last_updated": "2027-01-01T07:02:45.489182+00:00",
+   "legacy": false,
+   "name": "fast-http-proxy",
    "osv_url": null,
    "severity": "high",
    "type": "package",
@@ -30324,5 +31526,5 @@
   }
  },
  "schema": 2,
- "updated": "2027-01-01T00:32:16.019146+00:00"
+ "updated": "2027-01-01T08:15:55.494703+00:00"
 }
