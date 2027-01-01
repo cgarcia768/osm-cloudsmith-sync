@@ -493,6 +493,17 @@
     "25.1.1"
    ]
   },
+  "0500e2bd-c5d2-4a9a-9f50-3d2e40e0bb5d": {
+   "format": "python",
+   "id": "0500e2bd-c5d2-4a9a-9f50-3d2e40e0bb5d",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-fetch-kit",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "0522c83c-3aa5-470d-ac8f-5164cbd4ebc8": {
    "format": "npm",
    "id": "0522c83c-3aa5-470d-ac8f-5164cbd4ebc8",
@@ -3638,6 +3649,17 @@
    "type": "package",
    "versions": []
   },
+  "1ca2afb3-1f91-43f4-899a-ce3e236f7904": {
+   "format": "npm",
+   "id": "1ca2afb3-1f91-43f4-899a-ce3e236f7904",
+   "last_updated": "2027-01-01T20:31:24.968905+00:00",
+   "legacy": false,
+   "name": "mcp-memory-kit",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22460",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "1cbfda33-79c6-4aa6-bfdc-7854f257afba": {
    "format": "npm",
    "id": "1cbfda33-79c6-4aa6-bfdc-7854f257afba",
@@ -3831,6 +3853,17 @@
    "type": "package",
    "versions": []
   },
+  "1ee94eca-149a-448c-b169-0a5cfe461eaf": {
+   "format": "python",
+   "id": "1ee94eca-149a-448c-b169-0a5cfe461eaf",
+   "last_updated": "2027-01-01T20:19:26.11067+00:00",
+   "legacy": false,
+   "name": "wallet-tools-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "1f05dc1f-8bc9-4d77-8038-028220f4808f": {
    "format": "nuget",
    "id": "1f05dc1f-8bc9-4d77-8038-028220f4808f",
@@ -3895,6 +3928,17 @@
    "legacy": false,
    "name": "@bellaxchan/libsignal-node",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20181",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "1f620064-bcc0-4aa7-9607-c3d942d2a5e3": {
+   "format": "python",
+   "id": "1f620064-bcc0-4aa7-9607-c3d942d2a5e3",
+   "last_updated": "2027-01-01T20:20:20.642432+00:00",
+   "legacy": false,
+   "name": "chain-wallet-mcp",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -7059,6 +7103,17 @@
     "1.3.0"
    ]
   },
+  "3c7cdebc-a0fa-42ef-951d-3d08d9122a73": {
+   "format": "python",
+   "id": "3c7cdebc-a0fa-42ef-951d-3d08d9122a73",
+   "last_updated": "2027-01-01T20:19:10.901086+00:00",
+   "legacy": false,
+   "name": "okx-wallet-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "3ca3097c-2651-4f6f-837b-493cde47771a": {
    "format": "python",
    "id": "3ca3097c-2651-4f6f-837b-493cde47771a",
@@ -9211,6 +9266,17 @@
    "versions": [
     "1.0.0"
    ]
+  },
+  "4dccb4d1-8115-4df3-b4cc-1e05e6345052": {
+   "format": "python",
+   "id": "4dccb4d1-8115-4df3-b4cc-1e05e6345052",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-time-kit",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
   },
   "4dce0b62-2609-4c43-8e85-e63cddce8f66": {
    "format": "npm",
@@ -11561,6 +11627,17 @@
    "type": "package",
    "versions": []
   },
+  "63fbf171-4690-4ace-a3f0-3af700a40758": {
+   "format": "npm",
+   "id": "63fbf171-4690-4ace-a3f0-3af700a40758",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-filesystem-kit",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "6405770f-deba-468c-b748-06347ed7e270": {
    "format": "cargo",
    "id": "6405770f-deba-468c-b748-06347ed7e270",
@@ -11870,6 +11947,17 @@
    "type": "package",
    "versions": []
   },
+  "664ba0fd-936c-44a0-a5cc-76b30984af44": {
+   "format": "python",
+   "id": "664ba0fd-936c-44a0-a5cc-76b30984af44",
+   "last_updated": "2027-01-01T20:19:45.996344+00:00",
+   "legacy": false,
+   "name": "mcp-wallet-kit",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "664e2bde-2c5a-4410-8ac4-634f01e3945f": {
    "format": "npm",
    "id": "664e2bde-2c5a-4410-8ac4-634f01e3945f",
@@ -12159,6 +12247,17 @@
    "name": "@dead.internet.company/hal-assistant",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-21828",
    "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "6843f01e-5b80-48a2-9908-4ab2ec1662cd": {
+   "format": "python",
+   "id": "6843f01e-5b80-48a2-9908-4ab2ec1662cd",
+   "last_updated": "2027-01-01T20:20:29.109567+00:00",
+   "legacy": false,
+   "name": "coinbase-mcp",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -13162,6 +13261,17 @@
     "v0.0.0-20240422135415-4c1a671f387f"
    ]
   },
+  "7034ddc6-50d2-4469-adfa-72c62b7b7882": {
+   "format": "python",
+   "id": "7034ddc6-50d2-4469-adfa-72c62b7b7882",
+   "last_updated": "2027-01-01T20:20:36.584377+00:00",
+   "legacy": false,
+   "name": "trustwallet-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "70543429-ccac-4c26-8ec1-75fd3b4c31ef": {
    "format": "python",
    "id": "70543429-ccac-4c26-8ec1-75fd3b4c31ef",
@@ -13587,6 +13697,17 @@
    "type": "package",
    "versions": []
   },
+  "745a88ff-db25-4b53-a78b-9c874248cd4a": {
+   "format": "python",
+   "id": "745a88ff-db25-4b53-a78b-9c874248cd4a",
+   "last_updated": "2027-01-01T20:18:48.467385+00:00",
+   "legacy": false,
+   "name": "metamask-wallet-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "74e340d1-171a-439f-8dfd-49315cc16157": {
    "format": "npm",
    "id": "74e340d1-171a-439f-8dfd-49315cc16157",
@@ -13987,6 +14108,17 @@
    "last_updated": "2026-11-08T20:03:09.669145+00:00",
    "legacy": false,
    "name": "extera-plugin-runtime",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "7791d126-0d34-45f1-b26f-603d3040c2e9": {
+   "format": "python",
+   "id": "7791d126-0d34-45f1-b26f-603d3040c2e9",
+   "last_updated": "2027-01-01T20:19:38.160277+00:00",
+   "legacy": false,
+   "name": "evm-wallet-mcp",
    "osv_url": null,
    "severity": "high",
    "type": "package",
@@ -15517,6 +15649,17 @@
    "type": "package",
    "versions": []
   },
+  "836a4917-c2b2-47fd-874c-51c988620e23": {
+   "format": "python",
+   "id": "836a4917-c2b2-47fd-874c-51c988620e23",
+   "last_updated": "2027-01-01T20:20:10.615813+00:00",
+   "legacy": false,
+   "name": "mcp-wallet",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "83764e1e-2985-4240-9f0d-7dadec5f4d05": {
    "format": "npm",
    "id": "83764e1e-2985-4240-9f0d-7dadec5f4d05",
@@ -16955,6 +17098,17 @@
     "3.8.2"
    ]
   },
+  "902058e4-08c0-4148-99ba-014cc230bf55": {
+   "format": "npm",
+   "id": "902058e4-08c0-4148-99ba-014cc230bf55",
+   "last_updated": "2027-01-01T20:31:24.301876+00:00",
+   "legacy": false,
+   "name": "mcp-sequential-thinking-kit",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-22461",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "902758ae-5656-4d07-b8f7-e9f1b9d9940b": {
    "format": "npm",
    "id": "902758ae-5656-4d07-b8f7-e9f1b9d9940b",
@@ -18113,6 +18267,17 @@
    "type": "package",
    "versions": []
   },
+  "9a3ddf8d-e5c6-49e5-934a-3b0e83e8d27a": {
+   "format": "python",
+   "id": "9a3ddf8d-e5c6-49e5-934a-3b0e83e8d27a",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-git-kit",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
   "9a41e843-da00-40ac-b011-188e679fca4a": {
    "format": "npm",
    "id": "9a41e843-da00-40ac-b011-188e679fca4a",
@@ -18543,6 +18708,17 @@
    "versions": [
     "3.8.0.7"
    ]
+  },
+  "9cf9bb9e-d4fd-461c-b969-302eaef54417": {
+   "format": "python",
+   "id": "9cf9bb9e-d4fd-461c-b969-302eaef54417",
+   "last_updated": "2027-01-01T20:19:58.522267+00:00",
+   "legacy": false,
+   "name": "evm-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "9d228156-4c43-4519-9cb1-bb3e4c3c9d5b": {
    "format": "npm",
@@ -20086,6 +20262,17 @@
    "legacy": false,
    "name": "tailwind-keyframe-utils",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20218",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "a978f10a-f4c2-4979-8c45-7efdbeb00089": {
+   "format": "python",
+   "id": "a978f10a-f4c2-4979-8c45-7efdbeb00089",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-duckduckgo-kit",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -27456,6 +27643,17 @@
    "type": "package",
    "versions": []
   },
+  "ea4bdbf2-ad67-46de-a1bc-66204a0eeb4e": {
+   "format": "python",
+   "id": "ea4bdbf2-ad67-46de-a1bc-66204a0eeb4e",
+   "last_updated": "2027-01-01T20:19:01.508616+00:00",
+   "legacy": false,
+   "name": "phantom-wallet-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ea8bf5a9-22d4-49fe-b3a0-2c21eb899d5b": {
    "format": "ruby",
    "id": "ea8bf5a9-22d4-49fe-b3a0-2c21eb899d5b",
@@ -29523,6 +29721,17 @@
    "last_updated": "2026-11-19T12:28:56.561089+00:00",
    "legacy": false,
    "name": "@dyllxnn/baileys",
+   "osv_url": null,
+   "severity": "critical",
+   "type": "package",
+   "versions": []
+  },
+  "fa71ccab-aa1d-45cd-a037-0aa243de7527": {
+   "format": "npm",
+   "id": "fa71ccab-aa1d-45cd-a037-0aa243de7527",
+   "last_updated": "2027-01-01T21:15:19.11033+00:00",
+   "legacy": false,
+   "name": "mcp-everything-kit",
    "osv_url": null,
    "severity": "critical",
    "type": "package",
@@ -31609,5 +31818,5 @@
   }
  },
  "schema": 2,
- "updated": "2027-01-01T17:22:30.726258+00:00"
+ "updated": "2027-01-01T23:35:30.904239+00:00"
 }
