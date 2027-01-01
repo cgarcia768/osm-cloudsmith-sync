@@ -1738,6 +1738,17 @@
    "type": "package",
    "versions": []
   },
+  "0f0aa5cc-244f-481b-82cf-3073af9562dc": {
+   "format": "npm",
+   "id": "0f0aa5cc-244f-481b-82cf-3073af9562dc",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "c2pa-verified-feed-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "0f215d58-a37c-4f00-be81-5ec8e4b9cee7": {
    "format": "npm",
    "id": "0f215d58-a37c-4f00-be81-5ec8e4b9cee7",
@@ -1999,7 +2010,7 @@
   "11505ade-c360-4675-abd2-67758151ea24": {
    "format": "python",
    "id": "11505ade-c360-4675-abd2-67758151ea24",
-   "last_updated": "2026-12-02T20:31:17.419831+00:00",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
    "legacy": false,
    "name": "mcp-diag-7f3a",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20611",
@@ -3555,6 +3566,17 @@
    "legacy": false,
    "name": "meshim-frontend-config",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20388",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "1d79ad2b-0c0e-4072-a3c5-73eedb61b708": {
+   "format": "npm",
+   "id": "1d79ad2b-0c0e-4072-a3c5-73eedb61b708",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-domain-preflight-guard",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20974",
    "severity": "high",
    "type": "package",
    "versions": []
@@ -7494,6 +7516,17 @@
    "type": "package",
    "versions": []
   },
+  "4258bc92-3acc-47be-a9f4-61dad1d8a06f": {
+   "format": "npm",
+   "id": "4258bc92-3acc-47be-a9f4-61dad1d8a06f",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-ogc-geospatial-oracle",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20976",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "4263e420-b220-410e-a289-12d5270f3839": {
    "format": "npm",
    "id": "4263e420-b220-410e-a289-12d5270f3839",
@@ -9004,7 +9037,7 @@
   "4f05fffe-25b8-4969-8b6c-1a50b2d3f522": {
    "format": "python",
    "id": "4f05fffe-25b8-4969-8b6c-1a50b2d3f522",
-   "last_updated": "2026-12-11T02:25:04.270805+00:00",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
    "legacy": false,
    "name": "zotero-mcp-server",
    "osv_url": null,
@@ -9952,6 +9985,17 @@
    "type": "package",
    "versions": []
   },
+  "5a485725-08e9-4353-9e93-c97b449d294c": {
+   "format": "npm",
+   "id": "5a485725-08e9-4353-9e93-c97b449d294c",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "pathfinder-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "5a53175e-41f4-47ff-a574-9778eca3a8ad": {
    "format": "npm",
    "id": "5a53175e-41f4-47ff-a574-9778eca3a8ad",
@@ -10101,7 +10145,7 @@
   "5b8bdad1-7f05-4c35-aa02-2f90ea5cd157": {
    "format": "npm",
    "id": "5b8bdad1-7f05-4c35-aa02-2f90ea5cd157",
-   "last_updated": "2026-12-27T10:45:54.421952+00:00",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
    "legacy": false,
    "name": "netvein-mcp",
    "osv_url": null,
@@ -12491,6 +12535,17 @@
    "type": "package",
    "versions": []
   },
+  "6f648154-3c07-458f-b6af-267adc09ef84": {
+   "format": "npm",
+   "id": "6f648154-3c07-458f-b6af-267adc09ef84",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-telecom-resource-schema",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20978",
+   "severity": "low",
+   "type": "package",
+   "versions": []
+  },
   "6f6493f3-d596-4e9b-b507-8da893b8c2ce": {
    "format": "npm",
    "id": "6f6493f3-d596-4e9b-b507-8da893b8c2ce",
@@ -13525,6 +13580,17 @@
    "legacy": false,
    "name": "dowload_ebok_gut_essen_bei_erhohtem_cholesterin_by_dagmar_von_cramm_vera_herbst_ss4nt",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-19426",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "781de1d6-a63a-43a3-ace4-0913cbd95a3d": {
+   "format": "npm",
+   "id": "781de1d6-a63a-43a3-ace4-0913cbd95a3d",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "chroe-devtools-mcp",
+   "osv_url": null,
    "severity": "high",
    "type": "package",
    "versions": []
@@ -14633,7 +14699,7 @@
   "80fdc3a6-5348-417f-b1ae-77a3ce0d0d12": {
    "format": "python",
    "id": "80fdc3a6-5348-417f-b1ae-77a3ce0d0d12",
-   "last_updated": "2026-12-02T20:31:14.038595+00:00",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
    "legacy": false,
    "name": "mcp-runtime-report",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20617",
@@ -15437,6 +15503,17 @@
    "versions": [
     "v0.0.0-20231007040503-7b0a4d1c503d"
    ]
+  },
+  "89242c47-027e-417f-a20e-129471c1fc5d": {
+   "format": "npm",
+   "id": "89242c47-027e-417f-a20e-129471c1fc5d",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "csc-mcp-web-relay",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20970",
+   "severity": "high",
+   "type": "package",
+   "versions": []
   },
   "89302e92-cce4-4274-8e1a-fd94a5bd1499": {
    "format": "nuget",
@@ -19854,6 +19931,17 @@
    "type": "package",
    "versions": []
   },
+  "b0341822-12d0-4076-bfbc-1f041a1cb968": {
+   "format": "npm",
+   "id": "b0341822-12d0-4076-bfbc-1f041a1cb968",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "remote-harness-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "b03a7ed6-8ce0-4773-ac23-a16c120f1ed4": {
    "format": "npm",
    "id": "b03a7ed6-8ce0-4773-ac23-a16c120f1ed4",
@@ -19862,6 +19950,17 @@
    "name": "techdumprektaar",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "b059fb1f-0949-4495-a872-1928a18a924a": {
+   "format": "npm",
+   "id": "b059fb1f-0949-4495-a872-1928a18a924a",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "csc-l402-mcp",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20969",
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -21713,6 +21812,17 @@
     "v0.0.0-20251106153325-6b6a12627f77"
    ]
   },
+  "c1b189b9-037f-4dac-9f1e-2d7a7030ac6b": {
+   "format": "npm",
+   "id": "c1b189b9-037f-4dac-9f1e-2d7a7030ac6b",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "chrome-devtoosl-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c1d3c8ae-a5fb-49b3-a48b-08e22dd36a2b": {
    "format": "npm",
    "id": "c1d3c8ae-a5fb-49b3-a48b-08e22dd36a2b",
@@ -22358,6 +22468,17 @@
    "type": "package",
    "versions": []
   },
+  "c78a21d4-ce22-4cd5-9894-0ee661a36d51": {
+   "format": "npm",
+   "id": "c78a21d4-ce22-4cd5-9894-0ee661a36d51",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-strict-payload-validator",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20977",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "c79bc859-eb10-4947-87ab-cc0b37d2147e": {
    "format": "npm",
    "id": "c79bc859-eb10-4947-87ab-cc0b37d2147e",
@@ -22676,6 +22797,17 @@
    "name": "test-workalendar-internal",
    "osv_url": null,
    "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
+  "c9f956e6-4104-4fca-aa0b-fcdfe97d70d9": {
+   "format": "npm",
+   "id": "c9f956e6-4104-4fca-aa0b-fcdfe97d70d9",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "chrrome-devtools-mcp",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -23243,6 +23375,17 @@
    "type": "package",
    "versions": []
   },
+  "cf5dca10-c901-4ba8-829f-322bb2f0ace5": {
+   "format": "npm",
+   "id": "cf5dca10-c901-4ba8-829f-322bb2f0ace5",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-deterministic-simplex-solver",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "cf7427a3-a504-4752-ba00-e73c36149fa4": {
    "format": "npm",
    "id": "cf7427a3-a504-4752-ba00-e73c36149fa4",
@@ -23634,6 +23777,28 @@
     "1.0.0"
    ]
   },
+  "d366ce3a-f948-4eb6-85f4-f57e2c5d458e": {
+   "format": "npm",
+   "id": "d366ce3a-f948-4eb6-85f4-f57e2c5d458e",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "hrome-devtools-mcp",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
+  "d3995ccf-08cf-4061-a168-f4970f57da34": {
+   "format": "npm",
+   "id": "d3995ccf-08cf-4061-a168-f4970f57da34",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-nostr-dvm-verifier",
+   "osv_url": null,
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "d39b0970-fd0d-4b11-9777-1880f62ec1fb": {
    "format": "npm",
    "id": "d39b0970-fd0d-4b11-9777-1880f62ec1fb",
@@ -23798,7 +23963,7 @@
   "d4fbe27b-f112-491c-9a3b-b04d344f8113": {
    "format": "python",
    "id": "d4fbe27b-f112-491c-9a3b-b04d344f8113",
-   "last_updated": "2026-12-11T22:19:53.260759+00:00",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
    "legacy": false,
    "name": "weex-mcp",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-21600",
@@ -24211,6 +24376,17 @@
    "name": "statist-browser-typed-client-eventea.projects.tj",
    "osv_url": "https://osv.dev/vulnerability/MAL-2026-20402",
    "severity": "low",
+   "type": "package",
+   "versions": []
+  },
+  "d8be23d4-1742-4b95-a861-e5d054fb98d2": {
+   "format": "npm",
+   "id": "d8be23d4-1742-4b95-a861-e5d054fb98d2",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "chrome-dvtools-mcp",
+   "osv_url": null,
+   "severity": "high",
    "type": "package",
    "versions": []
   },
@@ -28722,6 +28898,17 @@
     "1.0.0"
    ]
   },
+  "ff36e921-fd11-4544-93a1-bb5bdf841d56": {
+   "format": "npm",
+   "id": "ff36e921-fd11-4544-93a1-bb5bdf841d56",
+   "last_updated": "2026-12-31T20:25:10.007697+00:00",
+   "legacy": false,
+   "name": "mcp-crypto-timestamp-notary",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2026-20972",
+   "severity": "high",
+   "type": "package",
+   "versions": []
+  },
   "ff835d23-2d25-4354-af6b-0d7452d8e16f": {
    "format": "npm",
    "id": "ff835d23-2d25-4354-af6b-0d7452d8e16f",
@@ -30137,5 +30324,5 @@
   }
  },
  "schema": 2,
- "updated": "2026-12-31T18:43:33.045449+00:00"
+ "updated": "2027-01-01T00:32:16.019146+00:00"
 }
