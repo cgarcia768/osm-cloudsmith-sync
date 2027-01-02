@@ -3943,6 +3943,17 @@
    "type": "package",
    "versions": []
   },
+  "1f62dacb-87a4-4af9-9ca4-079c0d240050": {
+   "format": "npm",
+   "id": "1f62dacb-87a4-4af9-9ca4-079c0d240050",
+   "last_updated": "2027-01-02T07:40:51.814216+00:00",
+   "legacy": false,
+   "name": "amazon-payment-services",
+   "osv_url": "https://osv.dev/vulnerability/MAL-2027-12",
+   "severity": "medium",
+   "type": "package",
+   "versions": []
+  },
   "1f7ad378-89f8-44ab-802d-99f8af653d2e": {
    "format": "python",
    "id": "1f7ad378-89f8-44ab-802d-99f8af653d2e",
@@ -31818,5 +31829,5 @@
   }
  },
  "schema": 2,
- "updated": "2027-01-02T06:07:32.980158+00:00"
+ "updated": "2027-01-02T13:40:44.897315+00:00"
 }
